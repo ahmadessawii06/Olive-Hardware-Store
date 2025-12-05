@@ -1,0 +1,125 @@
+/* variables.css - ملف الألوان والمتغيرات الموحد للفريق */
+
+:root {
+  /* ===== Brand Colors ===== */
+  /* الألوان الرئيسية للعلامة التجارية - olive/gold theme */
+  --color-primary: #6b7a54; /* Olive Green */
+  --color-primary-dark: #556145; /* Darker Olive */
+  --color-primary-light: #8a9a6e; /* Lighter Olive */
+
+  --color-secondary: #d4af37; /* Gold */
+  --color-secondary-dark: #b8941f; /* Darker Gold */
+  --color-secondary-light: #e5c76b; /* Lighter Gold */
+
+  /* ===== Neutral Colors ===== */
+  /* الألوان المحايدة للخلفيات والنصوص */
+  --color-dark: #1a1a1a; /* Almost Black */
+  --color-gray-900: #2d2d2d; /* Dark Gray */
+  --color-gray-800: #3d3d3d;
+  --color-gray-700: #4d4d4d;
+  --color-gray-600: #666666;
+  --color-gray-500: #808080;
+  --color-gray-400: #999999;
+  --color-gray-300: #b3b3b3;
+  --color-gray-200: #cccccc;
+  --color-gray-100: #e6e6e6;
+  --color-gray-50: #f5f5f5;
+  --color-white: #ffffff;
+
+  /* ===== Background Colors ===== */
+  --bg-primary: #6b7a54; /* استخدم للخلفيات الرئيسية */
+  --bg-secondary: #556145; /* خلفيات ثانوية */
+  --bg-light: #f5f5f0; /* خلفية فاتحة */
+  --bg-dark: #1a1a1a; /* خلفية داكنة */
+  --bg-card: #ffffff; /* خلفية البطاقات */
+  --bg-overlay: rgba(0, 0, 0, 0.7); /* للـ overlays */
+
+  /* ===== Text Colors ===== */
+  --text-primary: #1a1a1a; /* نص رئيسي */
+  --text-secondary: #4d4d4d; /* نص ثانوي */
+  --text-muted: #808080; /* نص باهت */
+  --text-light: #ffffff; /* نص فاتح على خلفية داكنة */
+  --text-gold: #d4af37; /* نص ذهبي للأسعار */
+
+  /* ===== State Colors ===== */
+  /* ألوان حالات العناصر */
+  --color-success: #4caf50;
+  --color-error: #f44336;
+  --color-warning: #ff9800;
+  --color-info: #2196f3;
+
+  /* ===== Border & Shadow ===== */
+  --border-color: #e6e6e6;
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+
+  /* ===== Spacing System ===== */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+
+  /* ===== Typography ===== */
+  --font-primary: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+    sans-serif;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 30px;
+  --font-size-4xl: 36px;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ===== Transitions ===== */
+  --transition-fast: 150ms ease-in-out;
+  --transition-base: 250ms ease-in-out;
+  --transition-slow: 350ms ease-in-out;
+
+  /* ===== Container ===== */
+  --container-max-width: 1200px;
+  --container-padding: 20px;
+}
+
+/* ===== Dark Mode Support (اختياري) ===== */
+[data-theme="dark"] {
+  --bg-primary: #2d2d2d;
+  --bg-secondary: #1a1a1a;
+  --bg-light: #3d3d3d;
+  --bg-card: #2d2d2d;
+  --text-primary: #ffffff;
+  --text-secondary: #cccccc;
+  --border-color: #4d4d4d;
+}
+
+/* ===== Helper Classes ===== */
+/* استخدم هذه الكلاسات مباشرة في JSX */
+.bg-primary {
+  background-color: var(--color-primary);
+}
+.bg-secondary {
+  background-color: var(--color-secondary);
+}
+.text-primary {
+  color: var(--text-primary);
+}
+.text-gold {
+  color: var(--text-gold);
+}
+.shadow-md {
+  box-shadow: var(--shadow-md);
+}
