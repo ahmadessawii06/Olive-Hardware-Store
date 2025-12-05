@@ -36,7 +36,7 @@ function App() {
           </div>
         </div>
         <div className="footer-bottom">
-          <p>&copy; 2024 Olive Hardware Store. جميع الحقوق محفوظة.</p>
+          <p>&copy; 2024-2025 Olive Hardware Store. جميع الحقوق محفوظة.</p>
         </div>
       </footer>
     </div>
