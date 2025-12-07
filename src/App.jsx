@@ -7,6 +7,7 @@ import Product from "./pages/Product";
 import Cart from "./pages/Cart";
 import LoginSignup from "./pages/Auth/LoginSignup";
 
+
 function App() {
   return (
     <div>
@@ -24,6 +25,7 @@ function App() {
 
           <Route path="/cart" element={<Cart />} />
           <Route path="/Login" element={<LoginSignup />} />
+        
         </Routes>
       </BrowserRouter>
     </div>
