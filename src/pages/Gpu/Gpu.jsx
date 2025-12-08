@@ -1,5 +1,5 @@
 import gpu1 from "../../assets/gpu1.png";
-import GpuCard from "../../components/gpucard/GpuCard"
+import {GpuCard} from "../../components/gpucard/GpuCard"
 function Gpu (){
     return (
         <div>
