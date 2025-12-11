@@ -6,6 +6,7 @@ import ShopCategory from "./pages/Auth/ShopCategory";
 import Product from "./pages/Product";
 import Cart from "./pages/Cart";
 import LoginSignup from "./pages/Auth/LoginSignup";
+import Cpu from "./pages/Cpu/Cpu";
 
 
 function App() {
@@ -15,7 +16,7 @@ function App() {
         <Navbar />
         <Routes>
           <Route path="/" element={<Shop />} />
-          <Route path="/cpu" element={<ShopCategory category="cpu" />} />
+          <Route path="/cpu" element={<Cpu/>} />
           <Route path="/gpu" element={<ShopCategory category="gpu" />} />
           <Route path="/cases" element={<ShopCategory category="cases" />} />
           <Route path="/ram" element={<ShopCategory category="ram" />} />

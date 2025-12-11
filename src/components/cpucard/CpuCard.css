@@ -1,0 +1,49 @@
+.cpu-card{
+width:400px;
+height: 350px;
+  margin-top: 15px;
+  margin-left: 45px;
+border:3px solide #6B7B4D;
+border-radius: 12px;
+  background: #fff;
+   overflow: hidden;
+   padding-bottom: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+.cpu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+.cpu-img {
+  width: 100%;
+  height: 200px;          /* اضبط الارتفاع حسب ما يناسب تصميمك */
+  object-fit: contain;    /* يخلي الصورة كاملة بدون تقطيع */
+  padding: 10px;          /* مساحة بسيطة حول الصورة */
+  background-color: #fff; 
+
+}
+.cpu-info{
+    display:flex;
+      justify-content: space-between; 
+      padding: 10px 12px;
+        margin-top: 20px;
+  font-size: 16px;
+  font-weight: 600;
+
+}
+.cpu-price {
+  color: #55623f;
+}
+.cpu-name {
+  
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+  display: block;
+  margin-top: 5px;
+  line-height: 1.2;
+}
+
+  
