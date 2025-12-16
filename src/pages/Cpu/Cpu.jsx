@@ -344,9 +344,13 @@ const cpuProducts = [
   },
 ];
 
+
 function Cpu() {
   return (
-    <div className="cpu-container">
+    <div style={{
+      display:"flex",
+      justifyContent:"center"
+    }} className="cpu-container">
       {cpuProducts.map((i, index) => (
         <ProductCard key={index} item={i} />
       ))}
