@@ -6,7 +6,7 @@ export function ProductCard({ item }) {
 
       <div className="container">
         <h3 className="gpu-name">{item.name}</h3>
-        <p className="gpu-price">${item.price}</p>
+        <p className="gpu-price">₪{item.price}</p>
         <button className="btn">ADD TO CART</button>
       </div>
     </div>
