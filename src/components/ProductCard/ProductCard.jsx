@@ -12,3 +12,4 @@ export function ProductCard({ item }) {
     </div>
   );
 }
+export default ProductCard;
