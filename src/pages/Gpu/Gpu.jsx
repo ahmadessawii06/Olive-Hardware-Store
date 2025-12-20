@@ -8,9 +8,9 @@ function Gpu() {
   useEffect(() => {
     const fetchGpus = async () => {
       try {
-        const res = await fetch("/api/products.json");
+        const res = await fetch("https://69456598ed253f51719b3e29.mockapi.io/api/gpus");
         const data = await res.json();
-        setGpuProducts(data.gpus);
+        setGpuProducts(data);
       } catch (err) {
         console.log(err);
       }
