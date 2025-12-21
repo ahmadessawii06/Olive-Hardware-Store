@@ -1,25 +1,39 @@
 import "./HeroSection.css";
 
-export default function HeroSection() {
+export default function HeroSection({
+  brand,
+  title,
+  subtitle,
+  image,
+  scrollToId,
+}) {
   return (
-    <div className="container">
-      <div className="content">
-        <div className="left-side">
-          <p className="brand">PC PARTS</p>
-          <h1 className="title">CPU PROCESSORS</h1>
-          <p className="subtitles">Powring your next upgtm</p>
-          <button className="btn">Latest Collection</button>
-          <a href="#" className="link">
-            View all Cpus
-          </a>
+    <section className="hero">
+      <div className="hero-container">
+        <div className="hero-left">
+          <span className="hero-brand">{brand}</span>
+
+          <h1 className="hero-title">{title}</h1>
+
+          <p className="hero-subtitle">{subtitle}</p>
+
+          <div className="hero-actions">
+            <a href={`#${scrollToId}`} className="hero-btn">
+              Latest Collection →
+            </a>
+
+            <a href={`#${scrollToId}`} className="hero-link">
+              View all CPUs
+            </a>
+          </div>
         </div>
 
-        <div className="right-side">
-          <div className="image-box">
-            <img src="" alt="" className="cpu-image" />
+        <div className="hero-right">
+          <div className="hero-image-box">
+            <img src={image} alt={title} />
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 }

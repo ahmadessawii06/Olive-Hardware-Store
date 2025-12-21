@@ -1,31 +1,40 @@
 import React from "react";
 import "./Hero.css";
-import { BugOffIcon, Hand } from "lucide-react";
-import { ArrowRight } from "lucide-react";
+import { Hand, ArrowRight } from "lucide-react";
 import pc from "../../assets/pc.png";
 
 function Hero() {
+  const scrollToPopular = () => {
+    document
+      .getElementById("popular-section")
+      ?.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
-    <div className="hero">
+    <section className="hero">
       <div className="hero-left">
-        <h2>PC PARTS A-Z</h2>
-        <div>
+        <h2 className="hero-brand">PC PARTS A-Z</h2>
+
+        <div className="hero-headline">
           <div className="hero-hand-icon">
-            <p>new</p>
+            <span>NEW</span>
             <Hand size={28} />
           </div>
-          <p>built for gamers</p>
-          <div>Newest Gaming Hardware</div>
+
+          <h1>Built for Gamers</h1>
+          <p className="hero-sub">Newest Gaming Hardware</p>
         </div>
-        <div className="hero-latest-btn">
-          <div>Latest Collection</div>
-          <ArrowRight size={23} />
-        </div>
+
+        <button className="hero-latest-btn" onClick={scrollToPopular}>
+          Latest Collection
+          <ArrowRight size={22} />
+        </button>
       </div>
+
       <div className="hero-right">
-        <img src={pc} alt="" />
+        <img src={pc} alt="Gaming PC" />
       </div>
-    </div>
+    </section>
   );
 }
 

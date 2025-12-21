@@ -1,13 +1,49 @@
+import { useLocation, useNavigate } from "react-router-dom";
 import "./ProductCard.css";
-export function ProductCard({ item }) {
-  return (
-    <div className="gpu-card">
-      <img src={item.image} alt={item.name} className="gpu-img" />
+import { Eye, ShoppingCart } from "lucide-react";
 
-      <div className="container">
-        <h3 className="gpu-name">{item.name}</h3>
-        <p className="gpu-price">₪{item.price}</p>
-        <button className="btn">ADD TO CART</button>
+export function ProductCard({ item }) {
+  const navigate = useNavigate();
+  const location = useLocation();
+
+  const category = location.pathname.includes("/cpu")
+    ? "cpu"
+    : location.pathname.includes("/gpu")
+    ? "gpu"
+    : location.pathname.includes("/case")
+    ? "case"
+    : location.pathname.includes("/ram")
+    ? "ram"
+    : "cpu";
+
+  const handleViewDetails = () => {
+    navigate(`/product/${category}/${item.id}`);
+  };
+  const handleAddToCart = (e) => {
+    e.stopPropagation();
+  };
+  return (
+    <div className="product-card" onClick={handleViewDetails}>
+      <div className="product-image-container">
+        <img src={item.image} alt={item.name} className="product-image" />
+        <div className="product-overlay">
+          <button className="view-details-btn" onClick={handleViewDetails}>
+            <Eye size={20} />
+            View Details
+          </button>
+        </div>
+      </div>
+
+      <div className="product-details">
+        <h3 className="product-name">{item.name}</h3>
+        <p className="product-brand">{item.brand || "Unknown Brand"}</p>
+
+        <div className="product-footer">
+          <span className="product-price">${item.price}</span>
+          <button className="cart-btn" onClick={handleAddToCart}>
+            <ShoppingCart size={18} />
+          </button>
+        </div>
       </div>
     </div>
   );

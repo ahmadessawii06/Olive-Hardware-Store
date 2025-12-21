@@ -1,11 +1,6 @@
 .hero {
   height: 100vh;
-  background: linear-gradient(
-    180deg,
-    #f5f6ed,
-    /* Cream Olive */ #e8ecd8 40%,
-    /* Soft Olive Tint */ #6b7d4f33 90% /* Olive Transparent Overlay */
-  );
+  background: linear-gradient(180deg, #f5f6ed, #e8ecd8 40%, #6b7d4f33 90%);
   display: flex;
 }
 .hero-left {
