@@ -1,8 +1,7 @@
-import "./App.css";
+// import "./App.css";
 import Navbar from "./components/Navbar/Navbar";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Shop from "./pages/Shop";
-import Product from "./pages/Product";
 import Cart from "./pages/Cart";
 import LoginSignup from "./pages/Auth/LoginSignup";
 
@@ -22,11 +21,9 @@ function App() {
 
           <Route path="/cpu" element={<Cpu />} />
           <Route path="/gpu" element={<Gpu />} />
-          <Route path="/case" element={<Case/>} />
+          <Route path="/case" element={<Case />} />
           <Route path="/ram" element={<HeroSection />} />
-          <Route path="/product" element={<Product />}>
-            <Route path=":productId" element={<Product />} />
-          </Route>
+
           <Route path="/product/:category/:id" element={<ProductDetail />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/Login" element={<LoginSignup />} />
