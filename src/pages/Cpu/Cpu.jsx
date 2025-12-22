@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import "./cpu.css";
-import ProductCard from "../../components/ProductCard/ProductCard";
+import { ProductCard } from "../../components/ProductCard/ProductCard";
 import Pagination from "../../components/Pagination/Pagination.jsx";
 import HeroSection from "../../components/HeroSection/HeroSection.jsx";
 import CpuLogo from "../../../public/images/cpu/logo.png";

@@ -7,7 +7,7 @@ import Cart from "./pages/Cart";
 import LoginSignup from "./pages/Auth/LoginSignup";
 
 import Cpu from "./pages/Cpu/Cpu";
-
+import Case from "./pages/Case/Case";
 import Gpu from "./pages/Gpu/Gpu";
 import HeroSection from "./components/HeroSection/HeroSection";
 import ProductDetail from "./components/ProductDetails/ProductDetail";
@@ -22,7 +22,7 @@ function App() {
 
           <Route path="/cpu" element={<Cpu />} />
           <Route path="/gpu" element={<Gpu />} />
-
+          <Route path="/case" element={<Case/>} />
           <Route path="/ram" element={<HeroSection />} />
           <Route path="/product" element={<Product />}>
             <Route path=":productId" element={<Product />} />
