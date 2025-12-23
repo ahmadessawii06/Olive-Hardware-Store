@@ -41,7 +41,6 @@ export function ProductCard({ item }) {
 
       <div className="product-details">
         <h3 className="product-name">{item.name}</h3>
-        <p className="product-brand">{item.brand || "Unknown Brand"}</p>
 
         <div className="product-footer">
           <span className="product-price">${item.price}</span>
