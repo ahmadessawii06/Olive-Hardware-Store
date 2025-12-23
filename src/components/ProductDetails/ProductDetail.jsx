@@ -19,16 +19,17 @@ function ProductDetail() {
         const apiUrls = {
           cpu: "https://69456598ed253f51719b3e29.mockapi.io/api/cpus",
           gpu: "https://69456598ed253f51719b3e29.mockapi.io/api/gpus",
-          case: "https://mock.zunoy.com/G6pYeKFn/cases",
-          ram: "https://mock.zunoy.com/G6pYeKFn/ram",
+          case: "https://694b1e4026e87077206754de.mockapi.io/api/cases",
+          ram: "https://694b1e4026e87077206754de.mockapi.io/api/ram",
+          popular: "https://694b200b26e870772067589f.mockapi.io/api/popular",
         };
 
         const res = await fetch(apiUrls[category]);
         const data = await res.json();
-        console.log(data);
+        // console.log(data);
 
         const foundProduct = data.find((item) => item.id == id);
-        console.log(foundProduct);
+        // console.log(foundProduct);
         setProduct(foundProduct);
         setLoading(false);
       } catch (err) {
@@ -43,7 +44,13 @@ function ProductDetail() {
   const handleAddToCart = () => {
     setAddedToCart(true);
     const cart = JSON.parse(localStorage.getItem("cart")) || [];
-    cart.push(product);
+    // cart.push(product);
+    cart.push({
+      ...product,
+      quantity: 1,
+      cartKey: `${category}-${product.id}`,
+    });
+
     localStorage.setItem("cart", JSON.stringify(cart));
     setTimeout(() => setAddedToCart(false), 2000);
   };
@@ -66,8 +73,6 @@ function ProductDetail() {
     );
   }
 
-  const productImages = [product.image, product.image, product.image];
-
   return (
     <div className="product-detail-page">
       <button className="back-btn" onClick={() => navigate(-1)}>
@@ -78,21 +83,7 @@ function ProductDetail() {
       <div className="product-detail-container">
         <div className="product-gallery">
           <div className="main-image">
-            <img src={productImages[selectedImage]} alt={product.name} />
-          </div>
-
-          <div className="image-thumbnails">
-            {productImages.map((img, index) => (
-              <div
-                key={index}
-                className={`thumbnail ${
-                  selectedImage === index ? "active" : ""
-                }`}
-                onClick={() => setSelectedImage(index)}
-              >
-                <img src={img} alt={`${product.name} ${index + 1}`} />
-              </div>
-            ))}
+            <img src={product.image} alt={product.name} />
           </div>
         </div>
 
@@ -135,9 +126,7 @@ function ProductDetail() {
               </div>
               <div className="spec-item">
                 <span className="spec-label">Model:</span>
-                <span className="spec-value">
-                  {product.model || product.name}
-                </span>
+                <span className="spec-value">{product.name}</span>
               </div>
               <div className="spec-item">
                 <span className="spec-label">Cores:</span>

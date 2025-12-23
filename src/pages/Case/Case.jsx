@@ -12,7 +12,7 @@ function Case() {
         image={CaseLogo}
         scrollToId="product-items"
       />
-      <ProductList apiURL="https://mock.zunoy.com/G6pYeKFn/cases" />
+      <ProductList apiURL="https://694b1e4026e87077206754de.mockapi.io/api/cases" />
     </>
   );
 }

@@ -8,7 +8,9 @@ function Popular() {
   useEffect(() => {
     const fetchProducts = async () => {
       try {
-        const res = await fetch("https://mock.zunoy.com/G6pYeKFn/popular");
+        const res = await fetch(
+          "https://694b200b26e870772067589f.mockapi.io/api/popular"
+        );
         if (!res.ok) throw new Error("Failed to fetch data");
         const data = await res.json();
         setProducts(data);

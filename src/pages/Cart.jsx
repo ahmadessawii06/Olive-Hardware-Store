@@ -21,20 +21,21 @@ export default function Cart() {
     return items ? JSON.parse(items) : [];
   });
 
-  const subtotal = cartItems.reduce((sum, item) => sum + item.price, 0);
+  const subtotal = cartItems.reduce(
+    (sum, item) => sum + item.price * (item.quantity ?? 1),
+    0
+  );
   const shipping = subtotal ? (subtotal > 1000 ? 0 : 24.99) : 0;
   const tax = subtotal * 0.1;
   const total = subtotal + shipping + tax;
 
   const updateQuantity = (id, change) => {
     setCartItems((prev) =>
-      prev.map((item) => {
-        if (item.id === id) {
-          const newQuantity = Math.max(1, (item.quantity ?? 0) + change);
-          return { ...item, quantity: newQuantity };
-        }
-        return item;
-      })
+      prev.map((item) =>
+        item.cartKey === id
+          ? { ...item, quantity: Math.max(1, item.quantity + change) }
+          : item
+      )
     );
   };
 
@@ -43,7 +44,7 @@ export default function Cart() {
   }, [cartItems]);
 
   const removeItem = (id) => {
-    setCartItems((prev) => prev.filter((item) => item.id !== id));
+    setCartItems((prev) => prev.filter((item) => item.cartKey !== id));
   };
 
   return (
@@ -88,7 +89,7 @@ export default function Cart() {
               <div className="space-y-6">
                 {cartItems.map((item) => (
                   <div
-                    key={crypto.randomUUID()}
+                    key={item.cartKey}
                     className="flex flex-col md:flex-row items-start md:items-center gap-6 p-6 border border-gray-200 rounded-xl hover:border-[#7c8b5f]/30 transition-all duration-300"
                   >
                     <div className="w-full h-32 overflow-hidden bg-gray-100 md:w-32 rounded-xl">
@@ -130,7 +131,7 @@ export default function Cart() {
                           <div className="flex items-center gap-4">
                             <div className="flex items-center overflow-hidden border border-gray-300 rounded-lg">
                               <button
-                                onClick={() => updateQuantity(item.id, -1)}
+                                onClick={() => updateQuantity(item.cartKey, -1)}
                                 className="p-3 transition-colors hover:bg-gray-100"
                                 disabled={item.quantity <= 1}
                               >
@@ -140,7 +141,7 @@ export default function Cart() {
                                 {item.quantity ?? 0}
                               </span>
                               <button
-                                onClick={() => updateQuantity(item.id, 1)}
+                                onClick={() => updateQuantity(item.cartKey, 1)}
                                 className="p-3 transition-colors hover:bg-gray-100"
                               >
                                 <Plus size={18} />
@@ -149,7 +150,7 @@ export default function Cart() {
 
                             <div className="flex items-center gap-2">
                               <button
-                                onClick={() => removeItem(item.id)}
+                                onClick={() => removeItem(item.cartKey)}
                                 className="p-3 text-red-500 transition-colors rounded-lg hover:bg-red-50"
                                 title="إزالة"
                               >

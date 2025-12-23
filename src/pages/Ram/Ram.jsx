@@ -12,7 +12,7 @@ function Ram() {
         image={RamLogo}
         scrollToId="product-items"
       />
-      <ProductList apiURL="https://mock.zunoy.com/G6pYeKFn/ram" />
+      <ProductList apiURL="https://694b1e4026e87077206754de.mockapi.io/api/ram" />
     </>
   );
 }
