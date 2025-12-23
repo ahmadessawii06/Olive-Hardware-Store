@@ -1,114 +1,68 @@
-import "./Pagination.css";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import Pagination from "@mui/material/Pagination";
+import Stack from "@mui/material/Stack";
 
-function Pagination({ totalItems, itemsPerPage, currentPage, onPageChange }) {
+function PaginationUI({ totalItems, itemsPerPage, currentPage, onPageChange }) {
   const totalPages = Math.ceil(totalItems / itemsPerPage);
-
-  const handlePageChange = (page) => {
-    if (page >= 1 && page <= totalPages && page !== currentPage) {
-      onPageChange(page);
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-  };
 
   if (totalPages <= 1) return null;
 
-  const renderPageNumbers = () => {
-    const pages = [];
-
-    if (totalPages <= 7) {
-      for (let i = 1; i <= totalPages; i++) {
-        pages.push(
-          <button
-            key={i}
-            className={`page-btn ${currentPage === i ? "active" : ""}`}
-            onClick={() => handlePageChange(i)}
-          >
-            {i}
-          </button>
-        );
-      }
-      return pages;
-    }
-
-    pages.push(
-      <button
-        key={1}
-        className={`page-btn ${currentPage === 1 ? "active" : ""}`}
-        onClick={() => handlePageChange(1)}
-      >
-        1
-      </button>
-    );
-
-    if (currentPage > 3) {
-      pages.push(
-        <span key="dots1" className="dots">
-          ...
-        </span>
-      );
-    }
-
-    for (
-      let i = Math.max(2, currentPage - 1);
-      i <= Math.min(totalPages - 1, currentPage + 1);
-      i++
-    ) {
-      pages.push(
-        <button
-          key={i}
-          className={`page-btn ${currentPage === i ? "active" : ""}`}
-          onClick={() => handlePageChange(i)}
-        >
-          {i}
-        </button>
-      );
-    }
-
-    if (currentPage < totalPages - 2) {
-      pages.push(
-        <span key="dots2" className="dots">
-          ...
-        </span>
-      );
-    }
-
-    pages.push(
-      <button
-        key={totalPages}
-        className={`page-btn ${currentPage === totalPages ? "active" : ""}`}
-        onClick={() => handlePageChange(totalPages)}
-      >
-        {totalPages}
-      </button>
-    );
-
-    return pages;
+  const handleChange = (event, value) => {
+    onPageChange(value);
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (
-    <div className="pagination">
-      <button
-        className="nav-btn"
-        onClick={() => handlePageChange(currentPage - 1)}
-        disabled={currentPage === 1}
-      >
-        <ChevronLeft size={20} />
-        <span>Previous</span>
-      </button>
+    <Stack alignItems="center" sx={{ py: 4 }}>
+      <Pagination
+        count={totalPages}
+        page={currentPage}
+        onChange={handleChange}
+        siblingCount={1}
+        boundaryCount={1}
+        shape="rounded"
+        sx={{
+          "& .MuiPaginationItem-root": {
+            minWidth: 44,
+            height: 44,
+            fontSize: "15px",
+            fontWeight: 600,
+            borderRadius: "10px",
+            border: "2px solid #e5e7eb",
+            color: "#374151",
+            transition: "all 0.25s ease",
+          },
 
-      <div className="page-numbers">{renderPageNumbers()}</div>
+          "& .MuiPaginationItem-root:hover": {
+            backgroundColor: "#f9fafb",
+            borderColor: "#7c8b5f",
+            color: "#7c8b5f",
+            transform: "translateY(-2px)",
+          },
 
-      <button
-        className="nav-btn"
-        onClick={() => handlePageChange(currentPage + 1)}
-        disabled={currentPage === totalPages}
-      >
-        <span>Next</span>
-        <ChevronRight size={20} />
-      </button>
-    </div>
+          "& .Mui-selected": {
+            background: "linear-gradient(135deg, #7c8b5f, #8a9a6d) !important",
+            color: "#fff",
+            borderColor: "#7c8b5f",
+            boxShadow: "0 4px 12px rgba(124,139,95,0.3)",
+            transform: "scale(1.08)",
+          },
+
+          "& .Mui-selected:hover": {
+            background: "linear-gradient(135deg, #5d6b47, #6b7a52) !important",
+          },
+
+          "& .MuiPaginationItem-previousNext": {
+            paddingInline: "14px",
+            fontWeight: 600,
+          },
+
+          "& .Mui-disabled": {
+            opacity: 0.5,
+          },
+        }}
+      />
+    </Stack>
   );
 }
 
-export default Pagination;
+export default PaginationUI;

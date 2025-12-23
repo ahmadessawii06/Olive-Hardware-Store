@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { ProductCard } from "../../components/ProductCard/ProductCard";
-import Pagination from "../../components/Pagination/Pagination";
+import PaginationUI from "../../components/Pagination/Pagination";
 
 function ProductList({ apiURL }) {
   const [products, setProducts] = useState([]);
@@ -8,7 +8,7 @@ function ProductList({ apiURL }) {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
-  const itemsPerPage = 25;
+  const itemsPerPage = 24;
 
   useEffect(() => {
     const fetchProducts = async () => {
@@ -82,8 +82,8 @@ function ProductList({ apiURL }) {
             </div>
 
             {products.length > itemsPerPage && (
-              <div className="my-10 flex w-full justify-center">
-                <Pagination
+              <div className="flex justify-center w-full my-10">
+                <PaginationUI
                   totalItems={products.length}
                   itemsPerPage={itemsPerPage}
                   currentPage={currentPage}

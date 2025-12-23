@@ -71,8 +71,7 @@ const Navbar = () => {
           to="/cart"
           style={{ textDecoration: "none", position: "relative" }}
         >
-          <ShoppingCart size={24} />
-          <div className="nav-cart-count">0</div>
+          <ShoppingCart size={27} />
         </Link>
       </div>
     </div>

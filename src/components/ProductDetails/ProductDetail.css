@@ -426,7 +426,6 @@
   }
 }
 
-/* Responsive */
 @media (max-width: 1024px) {
   .product-detail-container {
     grid-template-columns: 1fr;

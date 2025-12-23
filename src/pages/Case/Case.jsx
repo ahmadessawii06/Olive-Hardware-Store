@@ -12,9 +12,8 @@ function Case() {
         image={CaseLogo}
         scrollToId="product-items"
       />
-      <ProductList apiURL="https://69456598ed253f51719b3e29.mockapi.io/api/cpus" />
+      <ProductList apiURL="https://mock.zunoy.com/G6pYeKFn/cases" />
     </>
   );
 }
-
 export default Case;
