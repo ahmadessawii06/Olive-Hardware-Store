@@ -9,7 +9,7 @@ function Popular() {
     const fetchProducts = async () => {
       try {
         const res = await fetch(
-          "https://694b200b26e870772067589f.mockapi.io/api/popular"
+          "https://olive-hardware-storee.free.beeceptor.com/popular",
         );
         if (!res.ok) throw new Error("Failed to fetch data");
         const data = await res.json();

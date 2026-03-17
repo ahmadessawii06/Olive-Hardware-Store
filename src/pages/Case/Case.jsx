@@ -12,7 +12,7 @@ function Case() {
         image={CaseLogo}
         scrollToId="product-items"
       />
-      <ProductList apiURL="https://694b1e4026e87077206754de.mockapi.io/api/cases" />
+      <ProductList apiURL="https://olive-hardware-store.free.beeceptor.com/cases" />
     </>
   );
 }

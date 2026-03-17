@@ -8,7 +8,6 @@ function ProductDetail() {
   const navigate = useNavigate();
   const [product, setProduct] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [selectedImage, setSelectedImage] = useState(0);
   const [addedToCart, setAddedToCart] = useState(false);
 
   useEffect(() => {
@@ -17,11 +16,11 @@ function ProductDetail() {
       setLoading(true);
       try {
         const apiUrls = {
-          cpu: "https://69456598ed253f51719b3e29.mockapi.io/api/cpus",
-          gpu: "https://69456598ed253f51719b3e29.mockapi.io/api/gpus",
-          case: "https://694b1e4026e87077206754de.mockapi.io/api/cases",
-          ram: "https://694b1e4026e87077206754de.mockapi.io/api/ram",
-          popular: "https://694b200b26e870772067589f.mockapi.io/api/popular",
+          cpu: "https://olive-hardware-store.free.beeceptor.com/cpus",
+          gpu: "https://olive-hardware-store.free.beeceptor.com/gpus",
+          case: "https://olive-hardware-store.free.beeceptor.com/cases",
+          ram: "https://olive-hardware-storee.free.beeceptor.com/ram",
+          popular: "https://olive-hardware-storee.free.beeceptor.com/popular",
         };
 
         const res = await fetch(apiUrls[category]);
@@ -48,7 +47,7 @@ function ProductDetail() {
     cart.push({
       ...product,
       quantity: 1,
-      cartKey: `${category}-${product.id}`,
+      cartKey: `${category}-${product.id}-${Math.random()}`,
     });
 
     localStorage.setItem("cart", JSON.stringify(cart));

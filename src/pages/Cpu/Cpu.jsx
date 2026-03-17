@@ -12,7 +12,7 @@ function Cpu() {
         image={CpuLogo}
         scrollToId="product-items"
       />
-      <ProductList apiURL="https://69456598ed253f51719b3e29.mockapi.io/api/cpus" />
+      <ProductList apiURL="https://olive-hardware-store.free.beeceptor.com/cpus" />
     </>
   );
 }
