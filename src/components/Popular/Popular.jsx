@@ -8,9 +8,7 @@ function Popular() {
   useEffect(() => {
     const fetchProducts = async () => {
       try {
-        const res = await fetch(
-          "https://olive-hardware-storee.free.beeceptor.com/popular",
-        );
+        const res = await fetch("/api/popular.json");
         if (!res.ok) throw new Error("Failed to fetch data");
         const data = await res.json();
         setProducts(data);

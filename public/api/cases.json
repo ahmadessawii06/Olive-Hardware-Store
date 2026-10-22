@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "name": "Hyte Y70",
+    "image": "https://preview.redd.it/recently-built-my-first-pc-in-the-hyte-y70-v0-waq1gqovhcpd1.jpg?width=1080&crop=smart&auto=webp&s=df3b5a46920db6daae6810afd4d0139d3570ea63",
+    "price": 380,
+    "old_price": 450
+  },
+  {
+    "id": 2,
+    "name": "Black AIR 5400 @ QuakeCon 25 By CORSAIR",
+    "image": "https://d1q3zw97enxzq2.cloudfront.net/images/BLACKAIR5400LAUNCH.format-webp.webp",
+    "price": 580,
+    "old_price": 720
+  },
+  {
+    "id": 3,
+    "name": "Lian Li V3000 Plus",
+    "image": "https://media.pangoly.com/img/a/7/e/5/a7e513d6-fe43-4c6a-b640-fc3bd12609e8.jpg",
+    "price": 650,
+    "old_price": 750
+  },
+  {
+    "id": 4,
+    "name": "Cooler Master Cosmos C700M",
+    "image": "https://files.coolermaster.com/og-image/cosmos-c700m-30th-anniversary-edition-600x600.jpg",
+    "price": 620,
+    "old_price": 700
+  },
+  {
+    "id": 5,
+    "name": "Corsair iCUE 7000X RGB",
+    "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Cases/CC-9011226-WW/Gallery/7000X_RGB_BLACK_14.webp",
+    "price": 360,
+    "old_price": 420
+  },
+  {
+    "id": 6,
+    "name": "AeroCool P500C ARGB Mid Tower Case - Black",
+    "image": "https://aerocool.io/wp-content/uploads/2024/09/P500C-bk-infographics-2k-1-1024x1024.png",
+    "price": 115,
+    "old_price": 140
+  },
+  {
+    "id": 7,
+    "name": "Corsair Obsidian 1000D - Super Tower",
+    "image": "https://www.corsair.com/wp-content/uploads/2022/01/Press_03-10-18_01.png",
+    "price": 750,
+    "old_price": 850
+  },
+  {
+    "id": 8,
+    "name": "MUSETEX ATX PC Case 7 PWM ARGB",
+    "image": "https://m.media-amazon.com/images/I/81pnR0iHYiL._AC_SL1500_.jpg",
+    "price": 185,
+    "old_price": 260
+  },
+  {
+    "id": 9,
+    "name": "GAMDIAS RGB Tempered Glass Gaming Case",
+    "image": "https://m.media-amazon.com/images/I/81PZFUXrdRL._AC_SL1500_.jpg",
+    "price": 130,
+    "old_price": 180
+  },
+  {
+    "id": 10,
+    "name": "Lian Li O11 Dynamic EVO Black",
+    "image": "https://lian-li.com/wp-content/uploads/2021/12/evo-600-000.jpg",
+    "price": 220,
+    "old_price": 260
+  },
+  {
+    "id": 11,
+    "name": "NZXT H9 Flow Black",
+    "image": "https://alkosa.ps/wp-content/uploads/2024/05/LD0006006315.jpg",
+    "price": 195,
+    "old_price": 230
+  },
+  {
+    "id": 12,
+    "name": "ASUS ROG Hyperion GR701 Elite White Edition",
+    "image": "https://campusinformatique.com/wp-content/uploads/2024/04/BOITIER-ASUS-ROG-STRIX-HYPERION-GR701-WHITE.webp",
+    "price": 640,
+    "old_price": 750
+  },
+  {
+    "id": 13,
+    "name": "Phanteks NV9 Showcase Full-Tower Chassis",
+    "image": "https://img.overclockers.co.uk/images/CAS-PHK-00837/73f29403491fe960b4c683448713afe3.jpg",
+    "price": 395,
+    "old_price": 480
+  },
+  {
+    "id": 14,
+    "name": "Fractal Design North XL Charcoal Black",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd3UX_rVYs8Igbnffn28zH-fYTsiDg6OX7R2XgckjOTg&s=10",
+    "price": 285,
+    "old_price": 340
+  },
+  {
+    "id": 15,
+    "name": "DeepCool CH560 Digital (With Status Screen)",
+    "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cases/CH560_DIGITAL_WH/Overview/01_01.jpg?fm=webp&q=60",
+    "price": 155,
+    "old_price": 185
+  },
+  {
+    "id": 16,
+    "name": "MSI MPG GUNGNIR 300R Airflow Black",
+    "image": "https://m.media-amazon.com/images/I/81cl3Lm1aoL.jpg",
+    "price": 190,
+    "old_price": 220
+  },
+  {
+    "id": 17,
+    "name": "Be Quiet! Shadow Base 800 FX Black",
+    "image": "https://m.media-amazon.com/images/I/81Qh1JG+pQL._AC_UF350,350_QL80_.jpg",
+    "price": 240,
+    "old_price": 285
+  },
+  {
+    "id": 18,
+    "name": "Antec Performance 1 FT Full Tower",
+    "image": "https://www.antec.com/product/case/images/gallery-performance-1-ft-argb-01.jpg",
+    "price": 215,
+    "old_price": 260
+  },
+  {
+    "id": 19,
+    "name": "Thermaltake Ceres 500 TG ARGB",
+    "image": "https://thermaltake.com/cdn/shop/files/ceres_500_tg_argb_1_cd7f46be-a847-42be-914b-906abbd732a4.jpg?v=1785725392",
+    "price": 175,
+    "old_price": 210
+  },
+  {
+    "id": 20,
+    "name": "Cougar Duoface Pro RGB Mid Tower",
+    "image": "https://cougargaming.com/_cgrwdr_/wwdpp/wp-content/uploads/2023/11/DUOFACEPRORGB-01-550x550.jpg",
+    "price": 110,
+    "old_price": 145
+  },
+  {
+    "id": 21,
+    "name": "Montech KING 95 Pro Panoramic Case",
+    "image": "https://i5.walmartimages.com/seo/MONTECH-KING-95-PRO-Dual-Chamber-ATX-Mid-Tower-PC-Gaming-Case-High-Airflow-Toolless-Panels-Sturdy-Curved-Tempered-Glass-Front-Six-ARGB-PWM-Fan-Pre-in_114042a6-0dab-4e6b-b06a-c76edd8b51d3.dfc399c4337bb7d22b5b751c35cad8cf.jpeg",
+    "price": 185,
+    "old_price": 225
+  },
+  {
+    "id": 22,
+    "name": "Xigmatek Aquarius Plus Queen (Pink Edition)",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrPf1NKiXzT_wUYNM7r7Mtzh4AWRx_sOSTAQ&s",
+    "price": 140,
+    "old_price": 175
+  },
+  {
+    "id": 23,
+    "name": "Cooler Master MasterBox 540 ARGB",
+    "image": "https://a.storyblok.com/f/281110/46e0d72692/mb540_webpages_4000x4000_gallery-10.png",
+    "price": 125,
+    "old_price": 160
+  },
+  {
+    "id": 24,
+    "name": "Ant Esports ICE-112 Mid Tower Black",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5NbyXEnQ4TBKF4j_eElZrLlcmqp4zG6__aA&s",
+    "price": 75,
+    "old_price": 95
+  },
+  {
+    "id": 25,
+    "name": "Zalman Z10 Plus ARGB Mid Tower",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD2bjvwjjEKhkXwtyEiQEsi9_sdN-DVKOitw&s",
+    "price": 105,
+    "old_price": 135
+  },
+  {
+    "id": 26,
+    "name": "Phanteks Eclipse G360A Mid Tower White",
+    "image": "https://m.media-amazon.com/images/I/71esI9iP74L.jpg",
+    "price": 135,
+    "old_price": 165
+  },
+  {
+    "id": 27,
+    "name": "NZXT H6 Flow RGB Dual-Chamber",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSngSwEhOwxrf97VCkXjeqNOwEjk_VupfHVSQ&s",
+    "price": 165,
+    "old_price": 200
+  },
+  {
+    "id": 28,
+    "name": "Lian Li Lancool 216 RGB Black",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnKTLaYesjRKRacHIU21bQsudvCwTCtiQFCw&s",
+    "price": 145,
+    "old_price": 180
+  },
+  {
+    "id": 29,
+    "name": "BitFenix Nova Mesh mATX White",
+    "image": "https://m.media-amazon.com/images/I/71IyjdUShmL.jpg",
+    "price": 65,
+    "old_price": 85
+  },
+  {
+    "id": 30,
+    "name": "Corsair 5000D Airflow Tempered Glass",
+    "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Cases/base-5000d-airflow/Gallery/5000D_AF_WHITE_001.webp",
+    "price": 210,
+    "old_price": 255
+  }
+]

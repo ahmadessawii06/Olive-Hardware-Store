@@ -12,7 +12,7 @@ function Ram() {
         image={RamLogo}
         scrollToId="product-items"
       />
-      <ProductList apiURL="https://olive-hardware-storee.free.beeceptor.com/ram" />
+      <ProductList apiURL="/api/ram.json" />
     </>
   );
 }

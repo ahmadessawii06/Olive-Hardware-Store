@@ -13,7 +13,7 @@ function Gpu() {
         scrollToId="product-items"
       />
 
-      <ProductList apiURL="https://olive-hardware-store.free.beeceptor.com/gpus" />
+      <ProductList apiURL="/api/gpus.json" />
     </>
   );
 }

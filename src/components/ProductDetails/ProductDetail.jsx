@@ -16,11 +16,11 @@ function ProductDetail() {
       setLoading(true);
       try {
         const apiUrls = {
-          cpu: "https://olive-hardware-store.free.beeceptor.com/cpus",
-          gpu: "https://olive-hardware-store.free.beeceptor.com/gpus",
-          case: "https://olive-hardware-store.free.beeceptor.com/cases",
-          ram: "https://olive-hardware-storee.free.beeceptor.com/ram",
-          popular: "https://olive-hardware-storee.free.beeceptor.com/popular",
+          cpu: "/api/cpus.json",
+          gpu: "/api/gpus.json",
+          case: "/api/cases.json",
+          ram: "/api/ram.json",
+          popular: "/api/popular.json",
         };
 
         const res = await fetch(apiUrls[category]);
