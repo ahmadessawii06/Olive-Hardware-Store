@@ -5,6 +5,10 @@
 > OLIVE is a responsive storefront for browsing PC components, discovering popular
 > products, exploring hardware by brand, and managing a local shopping cart.
 
+## Live Preview
+
+[Open the live OLIVE Hardware Store](https://olive-store.netlify.app/)
+
 <p align="center">
   <img src="docs/screenshots/home.png" alt="OLIVE storefront homepage with gaming PC hero" width="100%" />
 </p>
