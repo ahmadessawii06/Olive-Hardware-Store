@@ -2,84 +2,84 @@
   {
     "id": 1,
     "name": "NVIDIA GeForce RTX 4090 24GB GDDR6X Graphics Card",
-    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=500",
+    "image": "/images/gpu/popular-nvidia-geforce-rtx-4090-24gb-gddr6x-graphics-card-1.webp",
     "price": 1599.99,
     "old_price": 1999.99
   },
   {
     "id": 2,
     "name": "AMD Ryzen 9 7950X 16-Core 32-Thread Desktop Processor",
-    "image": "https://images.unsplash.com/photo-1555617981-dac3880eac6e?w=500",
+    "image": "/images/cpu/popular-amd-ryzen-9-7950x-16-core-32-thread-desktop-processor-2.webp",
     "price": 549.99,
     "old_price": 699.99
   },
   {
     "id": 3,
     "name": "Corsair Vengeance DDR5 RAM 32GB (2x16GB) 6000MHz",
-    "image": "https://images.unsplash.com/photo-1562976540-1502c2145186?w=500",
+    "image": "/images/ram/popular-corsair-vengeance-ddr5-ram-32gb-2x16gb-6000mhz-3.webp",
     "price": 129.99,
     "old_price": 179.99
   },
   {
     "id": 4,
     "name": "Samsung 990 PRO 2TB PCIe 4.0 NVMe M.2 SSD",
-    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=500",
+    "image": "/images/storage/popular-samsung-990-pro-2tb-pcie-4-0-nvme-m-2-ssd-4.webp",
     "price": 189.99,
     "old_price": 249.99
   },
   {
     "id": 5,
     "name": "ASUS ROG Strix B650E-F Gaming WiFi Motherboard",
-    "image": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=500",
+    "image": "/images/motherboard/popular-asus-rog-strix-b650e-f-gaming-wifi-motherboard-5.webp",
     "price": 299.99,
     "old_price": 379.99
   },
   {
     "id": 6,
     "name": "Corsair RM850x 850W 80+ Gold Fully Modular Power Supply",
-    "image": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=500",
+    "image": "/images/psu/popular-corsair-rm850x-850w-80-gold-fully-modular-power-supply-6.webp",
     "price": 134.99,
     "old_price": 169.99
   },
   {
     "id": 7,
     "name": "NZXT H7 Flow RGB Mid-Tower ATX PC Gaming Case",
-    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=500",
+    "image": "/images/case/popular-nzxt-h7-flow-rgb-mid-tower-atx-pc-gaming-case-7.webp",
     "price": 139.99,
     "old_price": 179.99
   },
   {
     "id": 8,
     "name": "Noctua NH-D15 chromax.black CPU Cooler Dual Tower",
-    "image": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=500",
+    "image": "/images/cooler/popular-noctua-nh-d15-chromax-black-cpu-cooler-dual-tower-8.webp",
     "price": 109.99,
     "old_price": 129.99
   },
   {
     "id": 9,
     "name": "Intel Core i9-14900K 24-Core Desktop Processor",
-    "image": "https://images.unsplash.com/photo-1555617981-dac3880eac6e?w=500",
+    "image": "/images/cpu/popular-intel-core-i9-14900k-24-core-desktop-processor-9.webp",
     "price": 589.99,
     "old_price": 699.99
   },
   {
     "id": 10,
     "name": "Western Digital Black 4TB 7200RPM SATA HDD",
-    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=500",
+    "image": "/images/storage/popular-western-digital-black-4tb-7200rpm-sata-hdd-10.webp",
     "price": 119.99,
     "old_price": 159.99
   },
   {
     "id": 11,
     "name": "EVGA GeForce RTX 4070 Ti SUPER 16GB Graphics Card",
-    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=500",
+    "image": "/images/gpu/popular-evga-geforce-rtx-4070-ti-super-16gb-graphics-card-11.webp",
     "price": 849.99,
     "old_price": 999.99
   },
   {
     "id": 12,
     "name": "G.Skill Trident Z5 RGB 64GB DDR5 7200MHz Memory Kit",
-    "image": "https://images.unsplash.com/photo-1562976540-1502c2145186?w=500",
+    "image": "/images/ram/popular-g-skill-trident-z5-rgb-64gb-ddr5-7200mhz-memory-kit-12.webp",
     "price": 299.99,
     "old_price": 399.99
   }
