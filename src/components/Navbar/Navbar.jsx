@@ -1,8 +1,8 @@
 import "./Navbar.css";
-import logo from "../../assets/logo.png";
+import logo from "../Footer/assets/olive-logo.svg";
 import { ShoppingCart } from "lucide-react";
-import { useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, NavLink, useLocation } from "react-router-dom";
+import { navigationLabels } from "../../navigationLabels";
 
 const Navbar = () => {
   const location = useLocation();
@@ -14,51 +14,75 @@ const Navbar = () => {
     if (currentPath.includes("/gpu")) return "gpu";
     if (currentPath.includes("/case")) return "case";
     if (currentPath.includes("/ram")) return "ram";
+    if (currentPath.startsWith("/brands")) return "brands";
+    if (currentPath === "/about-us") return "about";
     return "home";
   };
 
-  const [menu, setMenu] = useState(getActiveMenu());
+  const menu = getActiveMenu();
 
   return (
     <div className="navbar">
-      <Link to="/" className="nav-logo" style={{ textDecoration: "none" }}>
-        <img src={logo} alt="logo" />
+      <Link to="/" className="nav-logo" aria-label="OLIVE Hardware Store home">
+        <img src={logo} alt="" width={64} height={64} />
+        <span className="nav-wordmark" aria-hidden="true">
+          <strong>OLIVE</strong>
+          <small>
+            {Array.from("Hardware Store", (character, index) => (
+              <span key={index}>{character === " " ? " " : character}</span>
+            ))}
+          </small>
+        </span>
       </Link>
 
       <ul className="nav-menu">
-        <li onClick={() => setMenu("home")}>
+        <li>
           <Link to="/" style={{ textDecoration: "none", color: "inherit" }}>
             Home
           </Link>
           {menu === "home" && <hr />}
         </li>
 
-        <li onClick={() => setMenu("cpu")}>
+        <li>
           <Link to="/cpu" style={{ textDecoration: "none", color: "inherit" }}>
-            Processors
+            {navigationLabels.cpu}
           </Link>
           {menu === "cpu" && <hr />}
         </li>
 
-        <li onClick={() => setMenu("gpu")}>
+        <li>
           <Link to="/gpu" style={{ textDecoration: "none", color: "inherit" }}>
-            Graphics Cards
+            {navigationLabels.gpu}
           </Link>
           {menu === "gpu" && <hr />}
         </li>
 
-        <li onClick={() => setMenu("case")}>
+        <li>
           <Link to="/case" style={{ textDecoration: "none", color: "inherit" }}>
-            Cases
+            {navigationLabels.case}
           </Link>
           {menu === "case" && <hr />}
         </li>
 
-        <li onClick={() => setMenu("ram")}>
+        <li>
           <Link to="/ram" style={{ textDecoration: "none", color: "inherit" }}>
-            RAM
+            {navigationLabels.ram}
           </Link>
           {menu === "ram" && <hr />}
+        </li>
+
+        <li>
+          <NavLink to="/brands" style={{ textDecoration: "none", color: "inherit" }}>
+            {navigationLabels.brands}
+          </NavLink>
+          {menu === "brands" && <hr />}
+        </li>
+
+        <li>
+          <NavLink to="/about-us">
+            About Us
+          </NavLink>
+          {menu === "about" && <hr />}
         </li>
       </ul>
 
