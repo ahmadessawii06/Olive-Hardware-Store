@@ -1,13 +1,27 @@
-import Hero from "../components/Hero/Hero";
-import Popular from "../components/Popular/Popular";
+import { useEffect, useState } from "react";
+import { catalogUrls, fetchProducts } from "../catalog";
+import { addItemToCart } from "../cartStorage";
+import HomePage from "./home/HomePage";
 
-const Shop = () => {
-  return (
-    <div>
-      <Hero />
-      <Popular />
-    </div>
-  );
-};
+function addFeaturedItem(product) {
+  addItemToCart(product, "popular");
+}
 
-export default Shop;
+export default function Shop() {
+  const [catalog, setCatalog] = useState({ products: [], loading: true, error: false });
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetchProducts(catalogUrls.popular, controller.signal)
+      .then((products) => {
+        if (!controller.signal.aborted) setCatalog({ products, loading: false, error: false });
+      })
+      .catch(() => {
+        if (!controller.signal.aborted) setCatalog({ products: [], loading: false, error: true });
+      });
+
+    return () => controller.abort();
+  }, []);
+
+  return <HomePage {...catalog} onAddToCart={addFeaturedItem} />;
+}
