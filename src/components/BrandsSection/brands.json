@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "nvidia",
+    "name": "NVIDIA",
+    "x": 43,
+    "y": 445,
+    "w": 335,
+    "h": 224
+  },
+  {
+    "slug": "amd",
+    "name": "AMD",
+    "x": 387,
+    "y": 445,
+    "w": 298,
+    "h": 224
+  },
+  {
+    "slug": "intel",
+    "name": "Intel",
+    "x": 694,
+    "y": 445,
+    "w": 305,
+    "h": 224
+  },
+  {
+    "slug": "asus",
+    "name": "ASUS",
+    "x": 1009,
+    "y": 445,
+    "w": 307,
+    "h": 224
+  },
+  {
+    "slug": "corsair",
+    "name": "Corsair",
+    "x": 1326,
+    "y": 445,
+    "w": 304,
+    "h": 224
+  },
+  {
+    "slug": "samsung",
+    "name": "Samsung",
+    "x": 43,
+    "y": 687,
+    "w": 272,
+    "h": 201
+  },
+  {
+    "slug": "western-digital",
+    "name": "Western Digital",
+    "x": 325,
+    "y": 687,
+    "w": 251,
+    "h": 201
+  },
+  {
+    "slug": "nzxt",
+    "name": "NZXT",
+    "x": 586,
+    "y": 687,
+    "w": 266,
+    "h": 201
+  },
+  {
+    "slug": "g-skill",
+    "name": "G.Skill",
+    "x": 862,
+    "y": 687,
+    "w": 249,
+    "h": 201
+  },
+  {
+    "slug": "noctua",
+    "name": "Noctua",
+    "x": 1121,
+    "y": 687,
+    "w": 248,
+    "h": 201
+  },
+  {
+    "slug": "evga",
+    "name": "EVGA",
+    "x": 1380,
+    "y": 687,
+    "w": 250,
+    "h": 201
+  }
+]

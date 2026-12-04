@@ -1,8 +1,9 @@
 import { useEffect, useState } from "react";
 import { ProductCard } from "../../components/ProductCard/ProductCard";
-import PaginationUI from "../../components/Pagination/Pagination";
+import PaginationUI from "../pagination/pagination";
+import { fetchBrandProducts, fetchProducts } from "../../catalog";
 
-function ProductList({ apiURL }) {
+function ProductList({ apiURL, brand }) {
   const [products, setProducts] = useState([]);
   const [currentPage, setCurrentPage] = useState(1);
   const [loading, setLoading] = useState(true);
@@ -11,27 +12,33 @@ function ProductList({ apiURL }) {
   const itemsPerPage = 24;
 
   useEffect(() => {
-    const fetchProducts = async () => {
+    const controller = new AbortController();
+    const loadProducts = async () => {
       setLoading(true);
+      setError(null);
       try {
-        const res = await fetch(apiURL);
-        if (!res.ok) throw new Error("Failed to fetch data");
-        const data = await res.json();
+        const data = brand
+          ? await fetchBrandProducts(brand.slug, controller.signal)
+          : await fetchProducts(apiURL, controller.signal);
+        if (controller.signal.aborted) return;
         setProducts(data);
-        setLoading(false);
       } catch (err) {
+        if (controller.signal.aborted) return;
         console.error(err);
         setError(err.message);
-        setLoading(false);
+      } finally {
+        if (!controller.signal.aborted) setLoading(false);
       }
     };
 
-    fetchProducts();
-  }, [apiURL]);
+    loadProducts();
+    return () => controller.abort();
+  }, [apiURL, brand]);
 
   const startIndex = (currentPage - 1) * itemsPerPage;
   const endIndex = startIndex + itemsPerPage;
   const currentItems = products.slice(startIndex, endIndex);
+  const Heading = brand ? "h1" : "h2";
   return (
     <>
       <div className="mx-auto max-w-[1400px] px-6 py-12 max-md:px-4 max-md:py-8 max-sm:px-3 max-sm:py-6">
@@ -39,12 +46,14 @@ function ProductList({ apiURL }) {
           className="mb-12 scroll-mt-[100px] text-center max-md:mb-8"
           id="product-items"
         >
-          <h2 className="mb-3 bg-gradient-to-br from-[#7c8b5f] to-[#5d6b47] bg-clip-text text-[36px] font-extrabold text-transparent text-[#111827] max-md:text-[28px] max-sm:text-2xl">
-            Available Products
-          </h2>
+          <Heading className="mb-3 bg-gradient-to-br from-[#7c8b5f] to-[#5d6b47] bg-clip-text text-[36px] font-extrabold text-transparent text-[#111827] max-md:text-[28px] max-sm:text-2xl">
+            {brand ? `${brand.name} Products` : "Available Products"}
+          </Heading>
           <p className="text-base font-medium text-[#6b7280] max-md:text-sm">
             {loading ? (
               "Loading..."
+            ) : error ? null : products.length === 0 ? (
+              "No products found."
             ) : (
               <>
                 Showing {startIndex + 1}-{Math.min(endIndex, products.length)}{" "}
@@ -77,7 +86,11 @@ function ProductList({ apiURL }) {
           <>
             <div className="mx-auto mb-8 grid max-w-[1400px] animate-[fadeInUp_0.5s_ease] grid-cols-[repeat(auto-fill,minmax(280px,1fr))] gap-[38px] px-6 max-xl:grid-cols-[repeat(auto-fill,minmax(250px,1fr))] max-xl:gap-5 max-md:grid-cols-[repeat(auto-fill,minmax(220px,1fr))] max-md:gap-4 max-md:px-4 max-sm:grid-cols-[repeat(auto-fill,minmax(160px,1fr))] max-sm:gap-3 max-sm:px-3">
               {currentItems.map((item) => (
-                <ProductCard key={item.id} item={item} />
+                <ProductCard
+                  key={`${item.category ?? ""}-${item.id}`}
+                  item={item}
+                  category={item.category}
+                />
               ))}
             </div>
 

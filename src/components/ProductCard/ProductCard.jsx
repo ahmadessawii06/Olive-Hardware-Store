@@ -2,11 +2,11 @@ import "./ProductCard.css";
 import { useLocation, useNavigate } from "react-router-dom";
 import { Eye, ShoppingCart } from "lucide-react";
 
-export function ProductCard({ item }) {
+export function ProductCard({ item, category: productCategory }) {
   const navigate = useNavigate();
   const location = useLocation();
 
-  const category = location.pathname.includes("/cpu")
+  const category = productCategory ?? (location.pathname.includes("/cpu")
     ? "cpu"
     : location.pathname.includes("/gpu")
     ? "gpu"
@@ -16,7 +16,7 @@ export function ProductCard({ item }) {
     ? "ram"
     : location.pathname.includes("/")
     ? "popular"
-    : "cpu";
+    : "cpu");
 
   const handleViewDetails = () => {
     navigate(`/product/${category}/${item.id}`);

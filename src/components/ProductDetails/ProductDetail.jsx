@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { ShoppingCart, Share2, Check, ArrowLeft, Star } from "lucide-react";
+import { catalogUrls } from "../../catalog";
 import "./ProductDetail.css";
 
 function ProductDetail() {
@@ -15,15 +16,7 @@ function ProductDetail() {
     const fetchProduct = async () => {
       setLoading(true);
       try {
-        const apiUrls = {
-          cpu: "/api/cpus.json",
-          gpu: "/api/gpus.json",
-          case: "/api/cases.json",
-          ram: "/api/ram.json",
-          popular: "/api/popular.json",
-        };
-
-        const res = await fetch(apiUrls[category]);
+        const res = await fetch(catalogUrls[category]);
         const data = await res.json();
         // console.log(data);
 
