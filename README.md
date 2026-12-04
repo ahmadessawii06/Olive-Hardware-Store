@@ -347,3 +347,58 @@ cart.
 
 **OLIVE Hardware Store** — a component storefront built for gamers and PC
 enthusiasts.
+
+## Contributors
+
+Thanks to everyone who helped build OLIVE Hardware Store.
+
+<p align="center">
+  <a href="https://github.com/zmayyalleh-alt">
+    <img src="https://avatars.githubusercontent.com/u/232754871?v=4" width="100" alt="Zaid's GitHub profile picture" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/mahadham96-blip">
+    <img src="https://avatars.githubusercontent.com/u/232162271?v=4" width="100" alt="Mahmoud's GitHub profile picture" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/waleed-dev-0">
+    <img src="https://avatars.githubusercontent.com/u/61951976?v=4" width="100" alt="Waleed's GitHub profile picture" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/saifabuzaroor">
+    <img src="https://avatars.githubusercontent.com/u/231072668?v=4" width="100" alt="Saif's GitHub profile picture" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/zmayyalleh-alt">Zaid</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/mahadham96-blip">Mahmoud</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/waleed-dev-0">Waleed</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/saifabuzaroor">Saif</a>
+</p>
+
+### Helper & Remaker
+
+<p align="center">
+  <a href="https://github.com/ahmadessawii06">
+    <img src="https://avatars.githubusercontent.com/u/233433829?v=4" width="100" alt="Ahmad's GitHub profile picture" />
+  </a>
+  <br />
+  <a href="https://github.com/ahmadessawii06"><strong>Ahmad Essawii</strong></a>
+  <br />
+  Helper &amp; Remaker
+</p>
+
+## Give this project a star
+
+If you like OLIVE Hardware Store, please consider giving the repository a
+⭐ on GitHub. Your support is appreciated!
+
+<p align="center">
+  <a href="https://github.com/waleed-dev-0/olive_hardware_store">
+    <strong>⭐ Give this project a star</strong>
+  </a>
+</p>
