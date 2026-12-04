@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "MSI PRO A620M E Motherboard",
+    "image": "/images/motherboard/msi-pro-a620m-e.webp",
+    "price": 89.99
+  },
+  {
+    "id": 2,
+    "name": "MSI B550M PRO VDH WIFI Motherboard",
+    "image": "/images/motherboard/msi-b550m-pro-vdh-wifi.webp",
+    "price": 109.99
+  },
+  {
+    "id": 3,
+    "name": "MSI PRO B650M P Motherboard",
+    "image": "/images/motherboard/msi-pro-b650m-p.webp",
+    "price": 119.99
+  },
+  {
+    "id": 4,
+    "name": "MSI MPG B550 GAMING PLUS Motherboard",
+    "image": "/images/motherboard/msi-mpg-b550-gaming-plus.webp",
+    "price": 129.99
+  },
+  {
+    "id": 5,
+    "name": "MSI PRO B760M A WIFI Motherboard",
+    "image": "/images/motherboard/msi-pro-b760m-a-wifi.webp",
+    "price": 139.99
+  },
+  {
+    "id": 6,
+    "name": "MSI MAG B550 TOMAHAWK Motherboard",
+    "image": "/images/motherboard/msi-mag-b550-tomahawk.webp",
+    "price": 149.99
+  },
+  {
+    "id": 7,
+    "name": "MSI PRO B650M A WIFI Motherboard",
+    "image": "/images/motherboard/msi-pro-b650m-a-wifi.webp",
+    "price": 149.99
+  },
+  {
+    "id": 8,
+    "name": "MSI PRO B760 P WIFI Motherboard",
+    "image": "/images/motherboard/msi-pro-b760-p-wifi.webp",
+    "price": 154.99
+  },
+  {
+    "id": 9,
+    "name": "MSI B760 GAMING PLUS WIFI Motherboard",
+    "image": "/images/motherboard/msi-b760-gaming-plus-wifi.webp",
+    "price": 164.99
+  },
+  {
+    "id": 10,
+    "name": "MSI PRO B650 P WIFI Motherboard",
+    "image": "/images/motherboard/msi-pro-b650-p-wifi.webp",
+    "price": 169.99
+  },
+  {
+    "id": 11,
+    "name": "MSI B650 GAMING PLUS WIFI Motherboard",
+    "image": "/images/motherboard/msi-b650-gaming-plus-wifi.webp",
+    "price": 179.99
+  },
+  {
+    "id": 12,
+    "name": "MSI MAG B760M MORTAR WIFI Motherboard",
+    "image": "/images/motherboard/msi-mag-b760m-mortar-wifi.webp",
+    "price": 189.99
+  },
+  {
+    "id": 13,
+    "name": "MSI MAG B650M MORTAR WIFI Motherboard",
+    "image": "/images/motherboard/msi-mag-b650m-mortar-wifi.webp",
+    "price": 199.99
+  },
+  {
+    "id": 14,
+    "name": "MSI MAG B650 TOMAHAWK WIFI Motherboard",
+    "image": "/images/motherboard/msi-mag-b650-tomahawk-wifi.webp",
+    "price": 219.99
+  },
+  {
+    "id": 15,
+    "name": "MSI MPG B650 EDGE WIFI Motherboard",
+    "image": "/images/motherboard/msi-mpg-b650-edge-wifi.webp",
+    "price": 239.99
+  },
+  {
+    "id": 16,
+    "name": "MSI MAG Z790 TOMAHAWK WIFI Motherboard",
+    "image": "/images/motherboard/msi-mag-z790-tomahawk-wifi.webp",
+    "price": 249.99
+  },
+  {
+    "id": 17,
+    "name": "MSI X670E GAMING PLUS WIFI Motherboard",
+    "image": "/images/motherboard/msi-x670e-gaming-plus-wifi.webp",
+    "price": 259.99
+  },
+  {
+    "id": 18,
+    "name": "MSI MAG X670E TOMAHAWK WIFI Motherboard",
+    "image": "/images/motherboard/msi-mag-x670e-tomahawk-wifi.webp",
+    "price": 289.99
+  },
+  {
+    "id": 19,
+    "name": "MSI MPG B650 CARBON WIFI Motherboard",
+    "image": "/images/motherboard/msi-mpg-b650-carbon-wifi.webp",
+    "price": 299.99
+  },
+  {
+    "id": 20,
+    "name": "MSI MPG X670E CARBON WIFI Motherboard",
+    "image": "/images/motherboard/msi-mpg-x670e-carbon-wifi.webp",
+    "price": 389.99
+  }
+]

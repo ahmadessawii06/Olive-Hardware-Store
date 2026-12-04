@@ -3,6 +3,7 @@ export const catalogUrls = {
   gpu: "/api/gpus.json",
   case: "/api/cases.json",
   ram: "/api/ram.json",
+  motherboard: "/api/motherboards.json",
   popular: "/api/popular.json",
 };
 
