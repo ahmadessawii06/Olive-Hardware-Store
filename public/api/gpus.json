@@ -1,180 +1,180 @@
 [
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/08/GPU-ACER-9070-6-300x300.png",
+    "image": "/images/gpu/amd-radeon-rx9070-oc-16gb-black-1.webp",
     "name": "AMD RADEON RX9070 OC 16GB BLACK",
     "price": 2900,
     "id": 1
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/06/GPU-MSI-3050VENTUS-300x300.png",
+    "image": "/images/gpu/gpu-gigabyte-geforce-rtx3050-windforce-oc-v2-6gb-2.webp",
     "name": "GPU GIGABYTE GEFORCE RTX3050 WINDFORCE OC V2 6GB",
     "price": 700,
     "id": 2
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2023/09/GPU-AS-D4060TI-O8G-WH-300x300.png",
+    "image": "/images/gpu/gpu-asus-dual-rtx4060ti-o8g-gaming-white-3.webp",
     "name": "GPU ASUS DUAL RTX4060TI-O8G-GAMING WHITE",
     "price": 2000,
     "id": 3
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/05/GPU-AS-ASTRAL-5080-300x300.png",
+    "image": "/images/gpu/gpu-asus-rog-astral-rtx5080-o16g-gaming-white-4.webp",
     "name": "GPU ASUS ROG ASTRAL RTX5080-O16G-GAMING-WHITE",
     "price": 7000,
     "id": 4
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/05/GPU-GB-5060-OC-300x300.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5060-inspire-2x-oc-8g-black-5.webp",
     "name": "GPU MSI GEFORCE RTX5060 INSPIRE 2X OC 8G BLACK",
     "price": 1600,
     "id": 5
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/10/GPU-ASUS-5070TI-16.png",
+    "image": "/images/gpu/gpu-asus-rog-strix-gaming-rtx5070ti-oc-16gb-black-6.webp",
     "name": "GPU ASUS ROG STRIX GAMING RTX5070TI OC 16GB BLACK",
     "price": 4900,
     "id": 6
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/05/GPU-GB-5060TI-OC.png",
+    "image": "/images/gpu/gpu-gigabyte-geforce-rtx5060ti-7.webp",
     "name": "GPU GIGABYTE GEFORCE RTX5060TI",
     "price": 2300,
     "id": 7
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/05/GPU-GB-5060TI-ERO.png",
+    "image": "/images/gpu/gpu-gigabyte-geforce-rtx5060ti-8.webp",
     "name": "GPU GIGABYTE GEFORCE RTX5060TI",
     "price": 2400,
     "id": 8
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/10/GPU-GB-5060-AERO.png",
+    "image": "/images/gpu/gpu-gigabyte-geforce-rtx5060-aero-oc-8g-9.webp",
     "name": "GPU GIGABYTE GEFORCE RTX5060-AERO-OC-8G",
     "price": 1624,
     "id": 9
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/05/GPU-GB-5060-OC.png",
+    "image": "/images/gpu/gpu-gigabyte-geforce-rtx5060-gaming-oc-8g-10.webp",
     "name": "GPU GIGABYTE GEFORCE RTX5060 GAMING OC 8G",
     "price": 1563,
     "id": 10
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/06/GPU-MSI-5060VENTUS.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5060-8gb-ventus-2x-oc-black-11.webp",
     "name": "GPU MSI GEFORCE RTX5060 8GB VENTUS 2X OC BLACK",
     "price": 1550,
     "id": 11
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/06/GPU-MSI-5060-SHADOW.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5060-8gb-shadow-2x-oc-black-12.webp",
     "name": "GPU MSI GEFORCE RTX5060 8GB SHADOW 2X OC BLACK",
     "price": 1420,
     "id": 12
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/07/GPU-MSI-5060-TRIO.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5060-8gb-gaming-trio-oc-black-13.webp",
     "name": "GPU MSI GEFORCE RTX5060 8GB GAMING TRIO OC BLACK",
     "price": 1650,
     "id": 13
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/06/GPU-MSI-3050VENTUS.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx3050-6gb-ventus-2x-oc-black-14.webp",
     "name": "GPU MSI GEFORCE RTX3050 6GB VENTUS 2X OC BLACK",
     "price": 766,
     "id": 14
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/10/GPU-MSI-5060TI-V3X.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5060ti-ventus-3x-oc-16gb-15.webp",
     "name": "GPU MSI GEFORCE RTX5060TI VENTUS 3X OC 16GB",
     "price": 2135,
     "id": 15
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/05/GPU-MSI-5060TI-TRIOC.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5060ti-gaming-trio-oc-16gb-16.webp",
     "name": "GPU MSI GEFORCE RTX5060TI GAMING TRIO OC 16GB",
     "price": 2450,
     "id": 16
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/07/GPU-MSI-5060VENTUS-W.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5060-8gb-ventus-2x-oc-white-17.webp",
     "name": "GPU MSI GEFORCE RTX5060 8GB VENTUS 2X OC WHITE",
     "price": 1550,
     "id": 17
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/04/GPU-MSI-5070-VENTUS.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5070-ventus-2x-oc-12gb-18.webp",
     "name": "GPU MSI GEFORCE RTX5070 VENTUS 2X OC 12GB",
     "price": 2650,
     "id": 18
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/06/GPU-MSI-5070VANG.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5070-vanguard-soc-12gb-19.webp",
     "name": "GPU MSI GEFORCE RTX5070 VANGUARD SOC 12GB",
     "price": 3000,
     "id": 19
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/07/GPU-MSI-5070-SHADOW.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5070-12gb-shadow-3x-oc-black-20.webp",
     "name": "GPU MSI GEFORCE RTX5070 12GB SHADOW 3X OC BLACK",
     "price": 2655,
     "id": 20
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/06/GPU-MSI-5070-TRIO.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5070-12gb-gaming-trio-oc-black-21.webp",
     "name": "GPU MSI GEFORCE RTX5070 12GB GAMING TRIO OC BLACK",
     "price": 2850,
     "id": 21
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/04/GPU-MSI5080-TRIO.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5080-16gb-gaming-trio-oc-black-22.webp",
     "name": "GPU MSI GEFORCE RTX5080 16GB GAMING TRIO OC BLACK",
     "price": 5700,
     "id": 22
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/05/GPU-MSI-5070TI-SHADOW.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5070ti-16gb-shadow-3x-oc-black-23.webp",
     "name": "GPU MSI GEFORCE RTX5070TI 16GB SHADOW 3X OC BLACK",
     "price": 3600,
     "id": 23
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/10/GPU-MSI-5070TI-TOC-W.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5070ti-16gb-gaming-trio-oc-white-24.webp",
     "name": "GPU MSI GEFORCE RTX5070TI 16GB GAMING TRIO OC WHITE",
     "price": 4080,
     "id": 24
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/04/GPU-MSI-5070VENTUS-W.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5070-ventus-2x-oc-12gb-white-25.webp",
     "name": "GPU MSI GEFORCE RTX5070 VENTUS 2X OC 12GB WHITE",
     "price": 3250,
     "id": 25
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/10/GPU-ZOTAC-5070AMP.png",
+    "image": "/images/gpu/gpu-zotac-geforce-rtx5070-amp-12gb-white-26.webp",
     "name": "GPU ZOTAC GEFORCE RTX5070 AMP 12GB WHITE",
     "price": 2646,
     "id": 26
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/08/GPU-5090-TRIO-B.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5090-32gb-gaming-trio-oc-black-27.webp",
     "name": "GPU MSI GEFORCE RTX5090 32GB GAMING TRIO OC BLACK",
     "price": 11200,
     "id": 27
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2025/03/GPU-MSI-5080-SHADOW.png",
+    "image": "/images/gpu/gpu-msi-geforce-rtx5080-16gb-shadow-3x-oc-black-28.webp",
     "name": "GPU MSI GEFORCE RTX5080 16GB SHADOW 3X OC BLACK",
     "price": 5500,
     "id": 28
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2021/03/GPU-PHOE-1050TI.png",
+    "image": "/images/gpu/gpu-asus-phoenix-gtx-1050-ti-4gb-29.webp",
     "name": "GPU ASUS PHOENIX GTX 1050 TI 4GB",
     "price": 500,
     "id": 29
   },
   {
-    "image": "https://watanimall.com/wp-content/uploads/2020/12/GPU-ASUS-ROG-STRIX-RTX2060S-8G-GAMING.png",
+    "image": "/images/gpu/gpu-asus-rog-strix-rtx2060s-8g-gaming-30.webp",
     "name": "GPU ASUS ROG STRIX RTX2060S-8G-GAMING",
     "price": 1300,
     "id": 30
