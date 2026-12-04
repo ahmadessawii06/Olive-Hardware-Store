@@ -1,9 +1,19 @@
-import { useEffect } from "react";
+﻿import { useEffect } from "react";
 import { Link } from "react-router-dom";
+import { ArrowUpRight, Github } from "lucide-react";
+import CategoryHeroBackground from "../CategoryHeroBackground";
+import "../category-hero.css";
 import "./about-us.css";
 
-const base = import.meta.env.BASE_URL;
-const asset = (name) => base + "olive-about/assets/" + name;
+const assets = import.meta.env.BASE_URL + "olive-about/assets/";
+const teamPhotos = import.meta.env.BASE_URL + "olive-about/team/";
+const team = [
+  { name: "Zaid", handle: "zmayyalleh-alt", photo: "zaid" },
+  { name: "Mahmoud", handle: "mahadham96-blip", photo: "mahmoud" },
+  { name: "Waleed", handle: "waleed-dev-0", photo: "waleed" },
+  { name: "Saif", handle: "saifabuzaroor", photo: "saif" },
+  { name: "Ahmad", handle: "ahmadessawii06", photo: "ahmad" },
+];
 
 export default function AboutUs() {
   useEffect(() => {
@@ -11,76 +21,73 @@ export default function AboutUs() {
   }, []);
 
   return (
-    <main className="olive-about" lang="en">
+    <main className="olive-about" lang="en" dir="ltr">
       <section className="oa-hero" aria-labelledby="oa-title">
-        <div className="oa-hero-inner">
-          <div className="oa-hero-copy">
-            <p className="oa-eyebrow">ABOUT OLIVE</p>
-            <h1 id="oa-title">We Build the Best<br />Experience for<br />Gamers and<br />PC Enthusiasts</h1>
-            <p>OLIVE delivers high-performance components, expertly curated builds, and a shopping experience designed for modern gamers, creators, and tech lovers.</p>
-            <Link to="/#popular-section" className="oa-cta">Explore Our Collection <img src={asset("arrow.svg")} alt="" /></Link>
+        <CategoryHeroBackground />
+        <div className="oa-container oa-hero-inner">
+          <div>
+            <p className="oa-eyebrow">About OLIVE</p>
+            <h1 id="oa-title">The right parts for <span>your next build.</span></h1>
+            <p className="oa-intro">
+              OLIVE is a PC hardware store for gamers and creators. Shop trusted
+              brands and get help choosing components that work together.
+            </p>
+            <Link to="/#popular-section" className="oa-cta">
+              Explore PC Parts <img src={assets + "arrow.svg"} alt="" />
+            </Link>
           </div>
-          <img src={asset("hero-pc.png")} alt="Premium white gaming PC with gold lighting and olive branches" className="oa-hero-photo" width="397" height="345" fetchPriority="high" />
+          <div className="oa-art">
+            <img
+              src={assets + "hero-pc.png"}
+              alt="White gaming PC with gold lighting"
+              className="oa-hero-photo"
+              width="397"
+              height="345"
+              fetchPriority="high"
+            />
+          </div>
         </div>
       </section>
-      <div className="oa-main">
-        <div className="oa-content">
-          <section className="oa-story" aria-labelledby="oa-story-title">
-            <h2 id="oa-story-title" className="oa-section-title">Our Story</h2>
-            <div className="oa-story-card">
-              <img src={asset("story-processor.png")} alt="AMD Ryzen processor seated on a motherboard" className="oa-story-photo" width="439" height="166" />
-              <p className="oa-story-copy">OLIVE is a specialized gaming hardware and PC components company focused on bringing premium performance, trusted products, and a true passion for technology to every customer.</p>
-            </div>
-          </section>
-          <section className="oa-benefits" aria-labelledby="oa-benefits-title">
-            <h2 id="oa-benefits-title" className="oa-section-title">Why Choose OLIVE?</h2>
-            <div className="oa-grid">
-              <article className="oa-feature">
-                <img src={asset("performance-art.png")} alt="" className="oa-feature-art" />
-                <h3>Powerful Performance</h3>
-                <p>Top-tier components from leading brands for smooth gaming and serious creative work.</p>
-              </article>
-              <article className="oa-feature">
-                <img src={asset("genuine-art.png")} alt="" className="oa-feature-art" />
-                <h3>Genuine Products</h3>
-                <p>100% authentic hardware with reliable warranties and trusted sourcing.</p>
-              </article>
-              <article className="oa-feature">
-                <img src={asset("prices-art.png")} alt="" className="oa-feature-art" />
-                <h3>Competitive Prices</h3>
-                <p>Excellent value, ongoing deals, and carefully selected products for every budget.</p>
-              </article>
-              <article className="oa-feature">
-                <img src={asset("assembly-art.png")} alt="" className="oa-feature-art" />
-                <h3>Expert Assembly</h3>
-                <p>Professionally built custom PCs with strong attention to quality, cooling, and cable management.</p>
-              </article>
-              <article className="oa-feature">
-                <img src={asset("shipping-art.png")} alt="" className="oa-feature-art" />
-                <h3>Fast Shipping</h3>
-                <p>Quick, secure delivery with careful packaging and order tracking.</p>
-              </article>
-              <article className="oa-feature">
-                <img src={asset("support-art.png")} alt="" className="oa-feature-art" />
-                <h3>Technical Support</h3>
-                <p>Friendly, knowledgeable support to help you choose the right parts and solve issues fast.</p>
-              </article>
-            </div>
-          </section>
+
+      <section className="oa-container oa-benefits" aria-labelledby="oa-benefits-title">
+        <h2 id="oa-benefits-title">Why shop OLIVE?</h2>
+        <div className="oa-grid">
+          <div>
+            <h3>Genuine hardware</h3>
+            <p>Authentic components from trusted manufacturers.</p>
+          </div>
+          <div>
+            <h3>Parts for your budget</h3>
+            <p>Options for your first build or your next upgrade.</p>
+          </div>
+          <div>
+            <h3>Practical advice</h3>
+            <p>Help choosing compatible parts for the way you use your PC.</p>
+          </div>
         </div>
-        <section className="oa-purpose" aria-label="Our mission and vision">
-          <article className="oa-purpose-card">
-            <img src={asset("mission-icon.png")} alt="" />
-            <h3>Our Mission</h3>
-            <p>To empower gamers and creators with reliable, high-performance components and a seamless buying experience.</p>
-          </article>
-          <article className="oa-purpose-card">
-            <img src={asset("vision-icon.png")} alt="" />
-            <h3>Our Vision</h3>
-            <p>To become the go-to destination for gaming hardware and performance PC builds in the region.</p>
-          </article>
-        </section>
-      </div>
+      </section>
+      <section className="oa-team" aria-labelledby="oa-team-title">
+        <div className="oa-container">
+          <h2 id="oa-team-title">Meet the developers</h2>
+          <ul className="oa-team-grid">
+            {team.map(({ name, handle, photo }) => (
+              <li key={handle}>
+                <a className="oa-team-profile" href={`https://github.com/${handle}`}
+                  target="_blank" rel="noopener noreferrer"
+                  aria-label={`${name} on GitHub`}>
+                  <img src={`${teamPhotos}${photo}.jpg`} alt="" width="96" height="96" loading="lazy" />
+                  <strong>{name}</strong>
+                  <span className="oa-team-handle">
+                    <Github size={15} aria-hidden="true" />
+                    @{handle}
+                    <ArrowUpRight size={14} aria-hidden="true" />
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
     </main>
   );
 }

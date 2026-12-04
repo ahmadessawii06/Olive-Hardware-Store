@@ -19,7 +19,7 @@
   pointer-events: none;
 }
 
-.category-hero .category-hero__dots {
+.category-hero__background .category-hero__dots {
   padding: 0;
   opacity: 0.09;
 }
