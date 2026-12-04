@@ -14,6 +14,7 @@ const Navbar = () => {
     if (currentPath.includes("/gpu")) return "gpu";
     if (currentPath.includes("/case")) return "case";
     if (currentPath.includes("/ram")) return "ram";
+    if (currentPath.startsWith("/motherboards") || currentPath.startsWith("/product/motherboard/")) return "motherboard";
     if (currentPath.startsWith("/brands")) return "brands";
     if (currentPath === "/about-us") return "about";
     return "home";
@@ -69,6 +70,13 @@ const Navbar = () => {
             {navigationLabels.ram}
           </Link>
           {menu === "ram" && <hr />}
+        </li>
+
+        <li>
+          <NavLink to="/motherboards">
+            {navigationLabels.motherboard}
+          </NavLink>
+          {menu === "motherboard" && <hr />}
         </li>
 
         <li>

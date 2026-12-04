@@ -1,0 +1,8 @@
+.motherboard-intro {
+  --category-art-scale: 100%;
+}
+
+.motherboard-intro .category-hero__scene img {
+  left: 7.5%;
+  right: auto;
+}

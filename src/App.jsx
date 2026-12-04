@@ -14,6 +14,7 @@ import Gpu from "./pages/Gpu/Gpu";
 import ProductDetail from "./components/ProductDetails/ProductDetail";
 import Footer from "./components/Footer/Footer";
 import Ram from "./pages/Ram/Ram";
+import Motherboard from "./pages/Motherboard/Motherboard";
 
 function ScrollToFragment() {
   const { pathname, hash } = useLocation();
@@ -48,6 +49,7 @@ function App() {
           <Route path="/gpu" element={<Gpu />} />
           <Route path="/case" element={<Case />} />
           <Route path="/ram" element={<Ram />} />
+          <Route path="/motherboards" element={<Motherboard />} />
           <Route path="/product/:category/:id" element={<ProductDetail />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/Login" element={<LoginSignup />} />

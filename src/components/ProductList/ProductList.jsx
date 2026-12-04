@@ -3,7 +3,7 @@ import { ProductCard } from "../../components/ProductCard/ProductCard";
 import PaginationUI from "../pagination/pagination";
 import { fetchBrandProducts, fetchProducts } from "../../catalog";
 
-function ProductList({ apiURL, brand }) {
+function ProductList({ apiURL, brand, category }) {
   const [products, setProducts] = useState([]);
   const [currentPage, setCurrentPage] = useState(1);
   const [loading, setLoading] = useState(true);
@@ -89,7 +89,7 @@ function ProductList({ apiURL, brand }) {
                 <ProductCard
                   key={`${item.category ?? ""}-${item.id}`}
                   item={item}
-                  category={item.category}
+                  category={category ?? item.category}
                 />
               ))}
             </div>

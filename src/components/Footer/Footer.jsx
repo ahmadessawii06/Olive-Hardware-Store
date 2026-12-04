@@ -32,6 +32,10 @@ const pages = [
     "to": "/ram"
   },
   {
+    "label": navigationLabels.motherboard,
+    "to": "/motherboards"
+  },
+  {
     "label": navigationLabels.brands,
     "to": "/brands"
   }

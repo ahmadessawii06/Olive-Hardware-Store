@@ -3,5 +3,6 @@ export const navigationLabels = {
   gpu: "Graphics Cards",
   case: "PC Cases",
   ram: "Memory",
+  motherboard: "Motherboards",
   brands: "Top Brands",
 };
