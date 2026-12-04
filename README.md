@@ -114,7 +114,7 @@ from the repository.
 | Routing | React Router |
 | Styling | Tailwind CSS, component-scoped CSS, and PostCSS |
 | Icons | Lucide React |
-| Pagination | `react-paginate` |
+| Pagination | Material UI (MUI) |
 | Product data | Static JSON files |
 | Cart persistence | Browser `localStorage` |
 
