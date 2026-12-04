@@ -12,16 +12,13 @@ function ProductDetail() {
   const [addedToCart, setAddedToCart] = useState(false);
 
   useEffect(() => {
-    // console.log(`ddddddddddddddddd ${id} www ${category}`);
     const fetchProduct = async () => {
       setLoading(true);
       try {
         const res = await fetch(catalogUrls[category]);
         const data = await res.json();
-        // console.log(data);
 
         const foundProduct = data.find((item) => item.id == id);
-        // console.log(foundProduct);
         setProduct(foundProduct);
         setLoading(false);
       } catch (err) {
@@ -36,7 +33,6 @@ function ProductDetail() {
   const handleAddToCart = () => {
     setAddedToCart(true);
     const cart = JSON.parse(localStorage.getItem("cart")) || [];
-    // cart.push(product);
     cart.push({
       ...product,
       quantity: 1,

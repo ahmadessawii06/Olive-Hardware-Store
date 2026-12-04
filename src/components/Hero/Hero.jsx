@@ -1,4 +1,3 @@
-import React from "react";
 import { Hand, ArrowRight } from "lucide-react";
 import pc from "../../assets/pc.png";
 import DotGrid from "../DotGrid/DotGrid";

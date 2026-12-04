@@ -1,5 +1,4 @@
-import React, { useEffect, useState } from "react";
-// import "./Popular.css";
+import { useEffect, useState } from "react";
 import ProductCard from "../ProductCard/ProductCard";
 
 function Popular() {
