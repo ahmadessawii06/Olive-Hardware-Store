@@ -1,20 +1,19 @@
-import HeroSection from "../../components/HeroSection/HeroSection";
-import RamLogo from "../../../public/images/ram/logo.png";
 import ProductList from "../../components/ProductList/ProductList";
+import CategoryHero from "../CategoryHero";
+import { navigationLabels } from "../../navigationLabels";
+import artwork from "./assets/ram-hero-retouched.webp";
 
-function Ram() {
+export default function Ram() {
   return (
     <>
-      <HeroSection
-        brand="PC PARTS-Z"
-        title="RAMs - Rams"
-        subtitle="Powering Your Next Upgrade"
-        image={RamLogo}
-        scrollToId="product-items"
+      <CategoryHero
+        title={`${navigationLabels.ram} (RAMs)`}
+        description="Powering Your Next Upgrade"
+        productLabel={navigationLabels.ram}
+        artwork={artwork}
+        artworkAlt="Three RGB-lit gaming memory modules"
       />
       <ProductList apiURL="/api/ram.json" />
     </>
   );
 }
-
-export default Ram;

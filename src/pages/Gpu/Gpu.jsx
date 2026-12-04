@@ -1,21 +1,19 @@
-import HeroSection from "../../components/HeroSection/HeroSection";
-import GpuLogo from "../../../public/images/gpu/logo.png";
 import ProductList from "../../components/ProductList/ProductList";
+import CategoryHero from "../CategoryHero";
+import { navigationLabels } from "../../navigationLabels";
+import artwork from "./assets/gpu-hero-retouched.webp";
 
-function Gpu() {
+export default function Gpu() {
   return (
     <>
-      <HeroSection
-        brand="PC PARTS-Z"
-        title="GPUs - Graphics Cards"
-        subtitle="Powering Your Next Upgrade"
-        image={GpuLogo}
-        scrollToId="product-items"
+      <CategoryHero
+        title={`${navigationLabels.gpu} (GPUs)`}
+        description="Unleash Next-Level Gaming, Creation, and AI Performance"
+        productLabel={navigationLabels.gpu}
+        artwork={artwork}
+        artworkAlt="Triple-fan graphics card and GeForce RTX box framed by golden olive branches"
       />
-
       <ProductList apiURL="/api/gpus.json" />
     </>
   );
 }
-
-export default Gpu;

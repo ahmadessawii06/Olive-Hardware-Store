@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500">
+  <defs>
+    <filter id="feather" x="-40" y="-60" width="1100" height="620" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="1.2"/>
+    </filter>
+  </defs>
+  <path fill="white" filter="url(#feather)" d="M650 0C338 50 97 225 76 445Q72 486 77 520H1040V-35H860Z"/>
+</svg>

@@ -1,20 +1,19 @@
-import HeroSection from "../../components/HeroSection/HeroSection.jsx";
-import CpuLogo from "../../../public/images/cpu/logo.png";
-import ProductList from "../../components/ProductList/ProductList.jsx";
+import ProductList from "../../components/ProductList/ProductList";
+import CategoryHero from "../CategoryHero";
+import { navigationLabels } from "../../navigationLabels";
+import artwork from "./assets/processors-hero-retouched.webp";
 
-function Cpu() {
+export default function Cpu() {
   return (
     <>
-      <HeroSection
-        brand="PC PARTS-Z"
-        title="CPUS - PROCESSORS"
-        subtitle="Powering Your Next Upgrade"
-        image={CpuLogo}
-        scrollToId="product-items"
+      <CategoryHero
+        title={`${navigationLabels.cpu} (CPUs)`}
+        description="Intel & AMD processors for gaming, productivity, and more"
+        productLabel={navigationLabels.cpu}
+        artwork={artwork}
+        artworkAlt="Intel Core i9 and AMD Ryzen 9 processors with their retail boxes"
       />
       <ProductList apiURL="/api/cpus.json" />
     </>
   );
 }
-
-export default Cpu;
