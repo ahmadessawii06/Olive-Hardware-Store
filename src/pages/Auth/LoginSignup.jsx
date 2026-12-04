@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Monitor, Cpu, Gamepad2, Shield, Eye, EyeOff } from "lucide-react";
+import { Eye, EyeOff } from "lucide-react";
+import "./auth.css";
 
 export default function LoginSignup() {
   const [isLogin, setIsLogin] = useState(true);
@@ -8,25 +9,13 @@ export default function LoginSignup() {
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen p-4 text-white bg-gradient-to-br from-gray-900 to-black">
-      <div className="absolute inset-0 overflow-hidden opacity-10">
-        <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-[#7c8b5f] rounded-full mix-blend-multiply filter blur-3xl"></div>
-        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-[#d4af37] rounded-full mix-blend-multiply filter blur-3xl"></div>
-        <div className="absolute transform -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2">
-          <div className="grid grid-cols-4 gap-8 opacity-20">
-            <Cpu className="w-16 h-16 text-[#7c8b5f]" />
-            <Monitor className="w-16 h-16 text-[#8a9a6d]" />
-            <Gamepad2 className="w-16 h-16 text-[#d4af37]" />
-            <Shield className="w-16 h-16 text-[#5d6b47]" />
-          </div>
-        </div>
-      </div>
+    <div className="olive-auth flex flex-col items-center justify-center min-h-screen p-4 text-white">
 
       <div className="relative z-10 w-full max-w-md">
         <div className="mb-8 text-center">
           <h1 className="mb-2 text-5xl font-bold tracking-wider">
             <span className="bg-gradient-to-r from-[#8a9a6d] via-[#d4af37] to-[#8a9a6d] bg-clip-text text-transparent">
-              NEWo
+              OLIVE
             </span>
           </h1>
           <p className="text-xl text-[#d4af37] font-semibold mb-1">
@@ -37,7 +26,7 @@ export default function LoginSignup() {
           </p>
         </div>
 
-        <div className="bg-gradient-to-br from-gray-800/80 to-gray-900/80 backdrop-blur-xl rounded-2xl p-8 border border-[#7c8b5f]/30 shadow-2xl">
+        <div className="olive-auth-panel rounded-2xl p-5 sm:p-8 border shadow-2xl">
           <div className="flex p-1 mb-8 bg-gray-900/50 rounded-xl">
             <button
               onClick={() => setIsLogin(true)}

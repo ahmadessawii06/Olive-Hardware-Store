@@ -1,0 +1,38 @@
+.olive-auth {
+  position: relative;
+  background: #202719;
+  padding-block: clamp(28px, 5vw, 72px);
+}
+
+.olive-auth::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(transparent 72%, #202719),
+    url("./auth-hardware.webp") center center / cover no-repeat;
+}
+
+.olive-auth .olive-auth-panel {
+  background: #252d20f5;
+  border-color: #c2ad6f59;
+}
+
+.olive-auth .olive-auth-panel input:not([type="checkbox"]),
+.olive-auth .olive-auth-panel > div:first-child {
+  background: #171e15;
+  border-color: #526044;
+}
+
+@media (max-width: 640px) {
+  .olive-auth {
+    padding-top: clamp(100px, 39vw, 240px);
+  }
+
+  .olive-auth::before {
+    height: 58vw;
+    background:
+      linear-gradient(transparent 54%, #202719),
+      url("./auth-hardware.webp") center top / cover no-repeat;
+  }
+}
