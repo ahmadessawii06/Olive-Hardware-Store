@@ -1,6 +1,7 @@
 import "./ProductCard.css";
 import { useLocation, useNavigate } from "react-router-dom";
 import { Eye, ShoppingCart } from "lucide-react";
+import { addItemToCart } from "../../cartStorage";
 
 export function ProductCard({ item, category: productCategory }) {
   const navigate = useNavigate();
@@ -23,14 +24,7 @@ export function ProductCard({ item, category: productCategory }) {
   };
   const handleAddToCart = (e) => {
     e.stopPropagation();
-    const cart = JSON.parse(localStorage.getItem("cart")) || [];
-
-    cart.push({
-      ...item,
-      quantity: 1,
-      cartKey: `${category}-${item.id}-${Math.random()}`,
-    });
-    localStorage.setItem("cart", JSON.stringify(cart));
+    addItemToCart(item, category);
   };
   return (
     <div className="product-card" onClick={handleViewDetails}>
