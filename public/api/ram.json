@@ -1,181 +1,181 @@
 [
   {
     "id": 1,
-    "image": "https://cdn.mos.cms.futurecdn.net/aFrdtqm8QLfdsRBkwhDjcC.jpg",
+    "image": "/images/ram/corsair-vengeance-rgb-pro-16gb-ddr4-3200mhz-1.webp",
     "name": "Corsair Vengeance RGB Pro 16GB DDR4 3200MHz",
     "price": 95
   },
   {
     "id": 2,
-    "image": "https://cdn.mos.cms.futurecdn.net/QXPYwckKooUZtfryoZmyN8.jpg",
+    "image": "/images/ram/corsair-vengeance-rgb-pro-32gb-ddr4-3600mhz-2.webp",
     "name": "Corsair Vengeance RGB Pro 32GB DDR4 3600MHz",
     "price": 165
   },
   {
     "id": 3,
-    "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2023/03/corsair-vengeance-lpx-ddr4-ram-product.png",
+    "image": "/images/ram/corsair-dominator-platinum-rgb-32gb-ddr5-6000mhz-3.webp",
     "name": "Corsair Dominator Platinum RGB 32GB DDR5 6000MHz",
     "price": 260
   },
   {
     "id": 4,
-    "image": "https://fixthephoto.com/images/content/best-ram-for-ryzen-3700x.png",
+    "image": "/images/ram/g-skill-trident-z-rgb-16gb-ddr4-3200mhz-4.webp",
     "name": "G.Skill Trident Z RGB 16GB DDR4 3200MHz",
     "price": 100
   },
   {
     "id": 5,
-    "image": "https://www.digitaltrends.com/wp-content/uploads/2019/04/bestram01.jpg",
+    "image": "/images/ram/g-skill-trident-z-rgb-32gb-ddr4-3600mhz-5.webp",
     "name": "G.Skill Trident Z RGB 32GB DDR4 3600MHz",
     "price": 175
   },
   {
     "id": 6,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uJhyNAyPxdDroKGZbi7GfEMALgMqUWpbOw&s",
+    "image": "/images/ram/g-skill-trident-z5-rgb-32gb-ddr5-6000mhz-6.webp",
     "name": "G.Skill Trident Z5 RGB 32GB DDR5 6000MHz",
     "price": 210
   },
   {
     "id": 7,
-    "image": "https://www.tpstech.in/cdn/shop/products/Kingston_Fury_Beast_DDR5_16GB_Rgb_Desktop_Gaming_RAM_-_From_TPSTech_-_main1_317ff796-fdd1-4901-bb1b-088b9549b610.jpg?v=1666095781&width=533",
+    "image": "/images/ram/kingston-fury-beast-rgb-16gb-ddr4-3200mhz-7.webp",
     "name": "Kingston Fury Beast RGB 16GB DDR4 3200MHz",
     "price": 90
   },
   {
     "id": 8,
-    "image": "https://www.dateks.lv/images/pic/2400/2400/778/1033.jpg",
+    "image": "/images/ram/kingston-fury-beast-rgb-32gb-ddr5-5600mhz-8.webp",
     "name": "Kingston Fury Beast RGB 32GB DDR5 5600MHz",
     "price": 195
   },
   {
     "id": 9,
-    "image": "https://media.kingston.com/kingston/product/ktc-product-memory-beast-ddr4-rgb-kit4-1-zm-lg.jpg",
+    "image": "/images/ram/kingston-fury-renegade-rgb-32gb-ddr5-6400mhz-9.webp",
     "name": "Kingston Fury Renegade RGB 32GB DDR5 6400MHz",
     "price": 245
   },
   {
     "id": 10,
-    "image": "https://media.kingston.com/kingston/product/ktc-product-beast-ddr4-rgb-dimm-1-top-sm.jpg",
+    "image": "/images/ram/teamgroup-t-force-delta-rgb-16gb-ddr4-3200mhz-10.webp",
     "name": "TeamGroup T-Force Delta RGB 16GB DDR4 3200MHz",
     "price": 85
   },
   {
     "id": 11,
-    "image": "https://www.shutterstock.com/image-photo/highspeed-gaming-ddr-ram-module-260nw-2359331941.jpg",
+    "image": "/images/ram/teamgroup-t-force-delta-rgb-32gb-ddr5-6000mhz-11.webp",
     "name": "TeamGroup T-Force Delta RGB 32GB DDR5 6000MHz",
     "price": 215
   },
   {
     "id": 12,
-    "image": "https://i.ebayimg.com/images/g/s~AAAeSwG2po1Rmv/s-l400.jpg",
+    "image": "/images/ram/teamgroup-t-force-vulcan-z-16gb-ddr4-3200mhz-12.webp",
     "name": "TeamGroup T-Force Vulcan Z 16GB DDR4 3200MHz",
     "price": 70
   },
   {
     "id": 13,
-    "image": "https://m.media-amazon.com/images/I/71b4yypoe0S._AC_UF1000,1000_QL80_.jpg",
+    "image": "/images/ram/crucial-ballistix-rgb-16gb-ddr4-3200mhz-13.webp",
     "name": "Crucial Ballistix RGB 16GB DDR4 3200MHz",
     "price": 80
   },
   {
     "id": 14,
-    "image": "https://m.media-amazon.com/images/I/71E9Hq54crL._AC_SL1500_.jpg",
+    "image": "/images/ram/crucial-ddr5-pro-rgb-32gb-5600mhz-14.webp",
     "name": "Crucial DDR5 Pro RGB 32GB 5600MHz",
     "price": 190
   },
   {
     "id": 15,
-    "image": "https://www.dateks.lv/images/pic/2400/2400/276/1550.jpg",
+    "image": "/images/ram/adata-xpg-spectrix-d60g-16gb-ddr4-3600mhz-15.webp",
     "name": "ADATA XPG Spectrix D60G 16GB DDR4 3600MHz",
     "price": 95
   },
   {
     "id": 16,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0UEEMFiRqViCjhfTeX27N_Sa4oVG2wC9DIg&s",
+    "image": "/images/ram/adata-xpg-lancer-rgb-32gb-ddr5-6000mhz-16.webp",
     "name": "ADATA XPG Lancer RGB 32GB DDR5 6000MHz",
     "price": 205
   },
   {
     "id": 17,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1m2krIRlAEvlXloHCx_BdNJ9BjcUDf0ZKSA&s",
+    "image": "/images/ram/cooler-master-ddr4-rgb-16gb-3200mhz-17.webp",
     "name": "Cooler Master DDR4 RGB 16GB 3200MHz",
     "price": 75
   },
   {
     "id": 18,
-    "image": "https://m.media-amazon.com/images/I/61QW0kaL2dL._AC_SL1500_.jpg",
+    "image": "/images/ram/cooler-master-ddr5-rgb-32gb-5600mhz-18.webp",
     "name": "Cooler Master DDR5 RGB 32GB 5600MHz",
     "price": 185
   },
   {
     "id": 19,
-    "image": "https://media.arvutitark.ee/HwdwZisEssOwvQUWRKpT1p5x9F8=/trim/fit-in/800x800/filters:format(webp)/https%3A%2F%2Fcms.arvutitark.ee%2Fstorage%2Fmedia-hub-olev%2F2023%2F02%2F353543%2Fmegs-097_megs_097_01.jpg",
+    "image": "/images/ram/patriot-viper-steel-rgb-16gb-ddr4-3200mhz-19.webp",
     "name": "Patriot Viper Steel RGB 16GB DDR4 3200MHz",
     "price": 85
   },
   {
     "id": 20,
-    "image": "https://www.silicon-power.com/upload/catalog_list_template_bg_pic_mobile/3-SiliconPower-Dram-Zenith-DDR4-RGB-RGB-Display-1200x1200__25H1189YUp.png",
+    "image": "/images/ram/patriot-viper-venom-rgb-32gb-ddr5-6000mhz-20.webp",
     "name": "Patriot Viper Venom RGB 32GB DDR5 6000MHz",
     "price": 210
   },
   {
     "id": 21,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQogo4vRjpyzdDV7_fZwJelB7AWRcqfyuHdJQ&s",
+    "image": "/images/ram/thermaltake-toughram-rgb-16gb-ddr4-3600mhz-21.webp",
     "name": "Thermaltake TOUGHRAM RGB 16GB DDR4 3600MHz",
     "price": 105
   },
   {
     "id": 22,
-    "image": "https://i5.walmartimages.com/seo/PNY-32GB-2x-16GB-XLR8-Gaming-DDR4-3200MHz-Notebook-Memory-MN32GK2D43200X_f8c1b920-5d1e-486a-a46d-16007f154b1c.277adf72ec52bdac9a0ddfdc69c36712.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+    "image": "/images/ram/thermaltake-toughram-rgb-32gb-ddr5-6000mhz-22.webp",
     "name": "Thermaltake TOUGHRAM RGB 32GB DDR5 6000MHz",
     "price": 230
   },
   {
     "id": 23,
-    "image": "https://c1.neweggimages.com/productimage/nb640/20-301-511-01.jpg",
+    "image": "/images/ram/zalman-ddr4-rgb-16gb-3200mhz-23.webp",
     "name": "Zalman DDR4 RGB 16GB 3200MHz",
     "price": 65
   },
   {
     "id": 24,
-    "image": "https://static.wixstatic.com/media/b9b3d1_428169566ef3476c853d4128d58671d0~mv2.jpg/v1/fill/w_480,h_480,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/b9b3d1_428169566ef3476c853d4128d58671d0~mv2.jpg",
+    "image": "/images/ram/asus-rog-strix-ddr4-rgb-16gb-3600mhz-24.webp",
     "name": "ASUS ROG Strix DDR4 RGB 16GB 3600MHz",
     "price": 120
   },
   {
     "id": 25,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe7LXKOBTrWBxTre5cS4gbpz7mPAd03Iql9A&s",
+    "image": "/images/ram/asus-rog-strix-ddr5-rgb-32gb-6000mhz-25.webp",
     "name": "ASUS ROG Strix DDR5 RGB 32GB 6000MHz",
     "price": 240
   },
   {
     "id": 26,
-    "image": "https://www.overclockers.com/wp-content/uploads/2021/05/4.png.webp",
+    "image": "/images/ram/gigabyte-aorus-ddr4-rgb-16gb-3200mhz-26.webp",
     "name": "Gigabyte AORUS DDR4 RGB 16GB 3200MHz",
     "price": 95
   },
   {
     "id": 27,
-    "image": "https://xgc.ps/wp-content/uploads/2023/12/Kingston-Fury-Beast-RGB-8GB-DDR4-Desktop-Memory-3200Mhz2.jpg",
+    "image": "/images/ram/gigabyte-aorus-ddr5-rgb-32gb-6000mhz-27.webp",
     "name": "Gigabyte AORUS DDR5 RGB 32GB 6000MHz",
     "price": 225
   },
   {
     "id": 28,
-    "image": "https://pcinternational.co.za/wp-content/uploads/32GBDDR55200CK.webp",
+    "image": "/images/ram/lexar-ares-rgb-32gb-ddr5-6000mhz-28.webp",
     "name": "Lexar ARES RGB 32GB DDR5 6000MHz",
     "price": 200
   },
   {
     "id": 29,
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmEhKfx422_1tdeWTnkCm4H13ckuhHuiGMJw&s",
+    "image": "/images/ram/lexar-thor-rgb-16gb-ddr4-3200mhz-29.webp",
     "name": "Lexar THOR RGB 16GB DDR4 3200MHz",
     "price": 75
   },
   {
     "id": 30,
-    "image": "https://wise-tech.com.pk/wp-content/uploads/2023/02/XPG-D50-Gaming-RAM.png",
+    "image": "/images/ram/biwin-black-opal-rgb-32gb-ddr5-6000mhz-30.webp",
     "name": "Biwin Black Opal RGB 32GB DDR5 6000MHz",
     "price": 195
   }
